@@ -1,0 +1,3 @@
+https://VASE-UZIVATELSKE-JMENO.github.io/side-a-records/
+
+(Poznámka: Po nahrání webu na GitHub Pages nebo jiný hosting nahraďte řádek výše svou skutečnou funkční URL adresou a tuto poznámku smažte.)

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Elsa Lindholm - Northern Drift">
+  <rect width="480" height="480" fill="#1c1c1c"/>
+  <rect x="46" y="139" width="11" height="143" fill="#8a8a82" opacity="0.9"/>
+<rect x="68" y="139" width="11" height="142" fill="#f2f2ef" opacity="0.55"/>
+<rect x="90" y="150" width="11" height="121" fill="#f2f2ef" opacity="0.55"/>
+<rect x="112" y="169" width="11" height="82" fill="#f2f2ef" opacity="0.55"/>
+<rect x="134" y="192" width="11" height="37" fill="#f2f2ef" opacity="0.55"/>
+<rect x="156" y="168" width="11" height="85" fill="#8a8a82" opacity="0.9"/>
+<rect x="178" y="149" width="11" height="123" fill="#f2f2ef" opacity="0.55"/>
+<rect x="200" y="139" width="11" height="143" fill="#f2f2ef" opacity="0.55"/>
+<rect x="222" y="139" width="11" height="142" fill="#f2f2ef" opacity="0.55"/>
+<rect x="244" y="150" width="11" height="120" fill="#f2f2ef" opacity="0.55"/>
+<rect x="266" y="170" width="11" height="81" fill="#8a8a82" opacity="0.9"/>
+<rect x="288" y="191" width="11" height="38" fill="#f2f2ef" opacity="0.55"/>
+<rect x="310" y="167" width="11" height="86" fill="#f2f2ef" opacity="0.55"/>
+<rect x="332" y="149" width="11" height="123" fill="#f2f2ef" opacity="0.55"/>
+<rect x="354" y="139" width="11" height="143" fill="#f2f2ef" opacity="0.55"/>
+<rect x="376" y="139" width="11" height="142" fill="#8a8a82" opacity="0.9"/>
+<rect x="398" y="151" width="11" height="119" fill="#f2f2ef" opacity="0.55"/>
+<rect x="420" y="170" width="11" height="80" fill="#f2f2ef" opacity="0.55"/>
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f2f2ef" opacity="0.68">SAR-011 · 2026</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f2f2ef" opacity="0.55">INDIE FOLK</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f2f2ef" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f2f2ef">Northern Drift</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f2f2ef" opacity="0.78">Elsa Lindholm</text>
+</svg>

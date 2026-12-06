@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Stan Getz &amp; João Gilberto - Getz / Gilberto">
+  <rect width="480" height="480" fill="#2c1e26"/>
+  <circle cx="76" cy="104" r="13.6" fill="#d99b66" opacity="0.9"/>
+<circle cx="123" cy="104" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="104" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="217" cy="104" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="264" cy="104" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="311" cy="104" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="358" cy="104" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="405" cy="104" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="76" cy="142" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="123" cy="142" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="142" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="217" cy="142" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="264" cy="142" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="311" cy="142" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="358" cy="142" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="405" cy="142" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="76" cy="180" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="123" cy="180" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="180" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="217" cy="180" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="264" cy="180" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="311" cy="180" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="358" cy="180" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="405" cy="180" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="76" cy="218" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="123" cy="218" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="218" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="217" cy="218" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="264" cy="218" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="311" cy="218" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="358" cy="218" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="405" cy="218" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="76" cy="256" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="123" cy="256" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="256" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="217" cy="256" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="264" cy="256" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="311" cy="256" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="358" cy="256" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="405" cy="256" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="76" cy="294" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="123" cy="294" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="170" cy="294" r="10.4" fill="#d99b66" opacity="0.9"/>
+<circle cx="217" cy="294" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="264" cy="294" r="4.0" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="311" cy="294" r="7.2" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="358" cy="294" r="10.4" fill="#f7f3f5" opacity="0.42"/>
+<circle cx="405" cy="294" r="13.6" fill="#f7f3f5" opacity="0.42"/>
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f7f3f5" opacity="0.68">SAR-048 · 1964</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f7f3f5" opacity="0.55">BOSSA NOVA / JAZZ</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f7f3f5" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f7f3f5">Getz / Gilberto</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f7f3f5" opacity="0.78">Stan Getz &amp; João Gilberto</text>
+</svg>

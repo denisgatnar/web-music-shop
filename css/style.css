@@ -1,0 +1,664 @@
+/* =========================================================
+   Side A Records – Vlastní styly (Bootstrap 5.3 nadstavba)
+   Minimalistický editorial vzhled vycházející z wireframu
+   ========================================================= */
+
+:root {
+  --sar-black: #141414;
+  --sar-ink: #1a1a19;
+  --sar-muted: #666661;
+  --sar-border: #dfdfda;
+  --sar-border-strong: #c8c8c2;
+  --sar-surface: #f7f7f4;
+  --sar-surface-alt: #efefe9;
+  --sar-white: #ffffff;
+  --sar-accent: #c84b28;
+  --sar-radius: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--sar-ink);
+  background-color: var(--sar-white);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.55;
+}
+
+/* Horní oznamovací lišta (dle wireframu) */
+.sar-topbar {
+  background-color: var(--sar-black);
+  color: var(--sar-white);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  padding: 0.45rem 0;
+  text-align: center;
+}
+.sar-topbar span.sep {
+  opacity: 0.45;
+  margin: 0 0.4rem;
+}
+
+/* Hlavní hlavička */
+.sar-header {
+  background-color: var(--sar-white);
+  border-bottom: 1px solid var(--sar-border);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.sar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--sar-black);
+  text-decoration: none;
+}
+.sar-brand:hover {
+  color: var(--sar-black);
+  opacity: 0.85;
+}
+.sar-brand-mark {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* Vyhledávání v hlavičce (věrné wireframu) */
+.sar-search-group {
+  background-color: var(--sar-surface);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  display: flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.sar-search-group:focus-within {
+  border-color: var(--sar-black);
+  background-color: var(--sar-white);
+}
+.sar-search-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sar-black);
+  margin-right: 0.5rem;
+  white-space: nowrap;
+}
+.sar-search-input {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 0.85rem;
+  padding: 0.5rem 0;
+  width: 100%;
+  color: var(--sar-ink);
+}
+.sar-search-input::placeholder {
+  color: #888882;
+}
+.sar-search-btn {
+  border: 0;
+  background: transparent;
+  color: var(--sar-muted);
+  padding: 0 0 0 0.4rem;
+  line-height: 1;
+}
+.sar-search-btn:hover {
+  color: var(--sar-black);
+}
+
+/* Tlačítka hlavičky */
+.sar-header-btn {
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  background: var(--sar-white);
+  color: var(--sar-black);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+.sar-header-btn:hover {
+  border-color: var(--sar-black);
+  background-color: var(--sar-surface);
+  color: var(--sar-black);
+}
+
+.sar-account-link {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--sar-black);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.5rem;
+}
+.sar-account-link:hover {
+  color: var(--sar-accent);
+}
+
+/* Druhá řada desktop navigace */
+.sar-nav-row {
+  padding-top: 0.15rem;
+  padding-bottom: 0.7rem;
+}
+.sar-nav-link {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #2e2e2c;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.sar-nav-link i {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+.sar-nav-link:hover {
+  color: var(--sar-black);
+  border-bottom-color: var(--sar-border-strong);
+}
+.sar-nav-link.active {
+  color: var(--sar-black);
+  font-weight: 700;
+  border-bottom-color: var(--sar-black);
+}
+.sar-nav-link.active i {
+  opacity: 1;
+}
+
+/* Drobečková navigace */
+.sar-breadcrumb-bar {
+  border-bottom: 1px solid var(--sar-border);
+  background-color: #fbfbfa;
+  font-size: 0.78rem;
+}
+.sar-breadcrumb-bar .breadcrumb {
+  margin-bottom: 0;
+  padding: 0.55rem 0;
+}
+.sar-breadcrumb-bar .breadcrumb-item a {
+  color: var(--sar-muted);
+  text-decoration: none;
+}
+.sar-breadcrumb-bar .breadcrumb-item a:hover {
+  color: var(--sar-black);
+  text-decoration: underline;
+}
+.sar-breadcrumb-bar .breadcrumb-item.active {
+  color: var(--sar-black);
+  font-weight: 600;
+}
+
+/* Mikro-štítky a nadpisy */
+.sar-kicker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sar-muted);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.sar-section-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--sar-black);
+  margin-bottom: 0;
+}
+
+.sar-view-all {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--sar-black);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.sar-view-all:hover {
+  color: var(--sar-accent);
+}
+
+/* Hero Carousel panel (věrný wireframu) */
+.sar-hero-box {
+  background-color: var(--sar-surface);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  overflow: hidden;
+}
+
+.sar-hero-title {
+  font-size: clamp(2rem, 3.8vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.07;
+  color: var(--sar-black);
+}
+
+.sar-hero-copy {
+  font-size: 0.98rem;
+  color: var(--sar-muted);
+  max-width: 34rem;
+}
+
+.sar-hero-media {
+  position: relative;
+  border: 1px solid var(--sar-border-strong);
+  background: #161925;
+  overflow: hidden;
+}
+.sar-hero-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 800 / 520;
+  object-fit: cover;
+}
+.sar-hero-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.65rem 0.95rem;
+  background: linear-gradient(transparent, rgba(14, 14, 14, 0.86));
+  color: #ffffff;
+  font-size: 0.76rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sar-carousel-controls {
+  border-top: 1px solid var(--sar-border);
+  background-color: var(--sar-white);
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.sar-carousel-dots {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0;
+  position: static;
+}
+.sar-carousel-dots button {
+  width: 24px !important;
+  height: 4px !important;
+  border: 0 !important;
+  background-color: var(--sar-border-strong) !important;
+  opacity: 1 !important;
+  padding: 0 !important;
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+.sar-carousel-dots button.active {
+  background-color: var(--sar-black) !important;
+  width: 38px !important;
+}
+
+/* Shop by format karty */
+.sar-format-card {
+  display: block;
+  text-decoration: none;
+  background-color: var(--sar-surface);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  padding: 1.05rem 1.15rem;
+  height: 100%;
+  transition: border-color 0.15s ease, transform 0.15s ease, background-color 0.15s ease;
+}
+.sar-format-card:hover {
+  border-color: var(--sar-black);
+  background-color: var(--sar-white);
+  transform: translateY(-2px);
+}
+.sar-format-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--sar-black);
+  margin: 0.2rem 0 0.2rem;
+}
+.sar-format-card p {
+  font-size: 0.8rem;
+  color: var(--sar-muted);
+  margin: 0;
+}
+
+/* Produktová karta desky (věrná wireframu) */
+.sar-product-card {
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  background-color: var(--sar-white);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.sar-product-card:hover {
+  border-color: var(--sar-black);
+  box-shadow: 0 8px 24px rgba(20, 20, 20, 0.06);
+}
+.sar-cover-wrap {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--sar-border);
+  background-color: var(--sar-surface-alt);
+  cursor: pointer;
+}
+.sar-cover-wrap img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.sar-product-card:hover .sar-cover-wrap img {
+  transform: scale(1.03);
+}
+.sar-cover-badge {
+  position: absolute;
+  top: 0.55rem;
+  left: 0.55rem;
+  background-color: rgba(20, 20, 20, 0.88);
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.48rem;
+  border-radius: 2px;
+}
+.sar-cover-badge.used {
+  background-color: #7a5c32;
+}
+.sar-cover-badge.pick {
+  background-color: var(--sar-accent);
+}
+.sar-product-body {
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.sar-product-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--sar-black);
+  margin-bottom: 0.12rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+.sar-product-title:hover {
+  text-decoration: underline;
+}
+.sar-product-artist {
+  font-size: 0.8rem;
+  color: var(--sar-muted);
+  margin-bottom: 0.55rem;
+}
+.sar-product-meta {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid #f0f0ec;
+}
+.sar-product-price {
+  font-weight: 700;
+  color: var(--sar-black);
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+.sar-product-actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+/* Staff Pick panel (věrný wireframu) */
+.sar-staff-box {
+  background-color: var(--sar-surface);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  padding: 1.5rem;
+}
+.sar-staff-cover {
+  border: 1px solid var(--sar-border-strong);
+  overflow: hidden;
+}
+.sar-staff-cover img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+/* Záložky (Navs & tabs) */
+.sar-tabs .nav-link {
+  color: var(--sar-muted);
+  font-weight: 600;
+  font-size: 0.88rem;
+  border: 1px solid transparent;
+  border-radius: var(--sar-radius) var(--sar-radius) 0 0;
+  padding: 0.65rem 1.05rem;
+}
+.sar-tabs .nav-link:hover {
+  color: var(--sar-black);
+  border-color: var(--sar-border) var(--sar-border) transparent;
+}
+.sar-tabs .nav-link.active {
+  color: var(--sar-black);
+  background-color: var(--sar-surface);
+  border-color: var(--sar-border) var(--sar-border) var(--sar-surface);
+}
+.sar-tab-pane {
+  background-color: var(--sar-surface);
+  border: 1px solid var(--sar-border);
+  border-top: 0;
+  padding: 1.5rem;
+  border-radius: 0 0 var(--sar-radius) var(--sar-radius);
+}
+
+/* Newsletter pás (věrný wireframu) */
+.sar-newsletter {
+  background-color: var(--sar-surface-alt);
+  border-top: 1px solid var(--sar-border);
+  padding: 2.25rem 0;
+}
+
+/* Patička (věrná wireframu) */
+.sar-footer {
+  background-color: var(--sar-black);
+  color: #d8d8d4;
+  padding: 2.5rem 0 2rem;
+  font-size: 0.84rem;
+}
+.sar-footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.sar-footer a:hover {
+  text-decoration: underline;
+  color: #e8e8e2;
+}
+.sar-footer-muted {
+  color: #9b9b95;
+  font-size: 0.78rem;
+}
+
+/* Tlačítka – čistší rohy */
+.btn {
+  border-radius: var(--sar-radius);
+  font-weight: 600;
+}
+.btn-dark {
+  background-color: var(--sar-black);
+  border-color: var(--sar-black);
+}
+.btn-dark:hover {
+  background-color: #2c2c2a;
+  border-color: #2c2c2a;
+}
+
+/* DataTable úpravy pro Bootstrap 5 */
+.sar-table-wrap {
+  background: var(--sar-white);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  padding: 1.25rem;
+}
+#catalogTable thead th {
+  background-color: var(--sar-surface);
+  color: var(--sar-black);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--sar-black);
+  white-space: nowrap;
+}
+#catalogTable tbody td {
+  vertical-align: middle;
+  font-size: 0.86rem;
+}
+.sar-thumb-sm {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 1px solid var(--sar-border);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+.dataTables_wrapper .page-item.active .page-link {
+  background-color: var(--sar-black);
+  border-color: var(--sar-black);
+  color: #fff;
+}
+.dataTables_wrapper .page-link {
+  color: var(--sar-black);
+  border-radius: var(--sar-radius) !important;
+}
+
+/* Hlavička podstránky */
+.sar-page-head {
+  background-color: var(--sar-surface);
+  border-bottom: 1px solid var(--sar-border);
+  padding: 2rem 0;
+}
+.sar-page-head h1 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35rem;
+}
+
+/* Formulář */
+.sar-form-section {
+  background-color: var(--sar-white);
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.sar-form-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--sar-border);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.form-control, .form-select, .input-group-text {
+  border-radius: var(--sar-radius);
+  border-color: var(--sar-border-strong);
+  font-size: 0.9rem;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--sar-black);
+  box-shadow: 0 0 0 0.2rem rgba(20, 20, 20, 0.12);
+}
+
+/* Filtrační tlačítka */
+.sar-filter-btn {
+  border: 1px solid var(--sar-border-strong);
+  background: var(--sar-white);
+  color: var(--sar-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.38rem 0.8rem;
+  border-radius: var(--sar-radius);
+}
+.sar-filter-btn:hover {
+  border-color: var(--sar-black);
+}
+.sar-filter-btn.active {
+  background-color: var(--sar-black);
+  border-color: var(--sar-black);
+  color: var(--sar-white);
+}
+
+/* Košík */
+.sar-cart-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--sar-border);
+}
+.sar-cart-item img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border: 1px solid var(--sar-border);
+}
+
+/* Mobilní úpravy (2 sloupce karet dle wireframu) */
+@media (max-width: 575.98px) {
+  .sar-product-body {
+    padding: 0.65rem 0.7rem;
+  }
+  .sar-product-title {
+    font-size: 0.85rem;
+  }
+  .sar-product-artist {
+    font-size: 0.72rem;
+  }
+  .sar-product-meta {
+    font-size: 0.72rem;
+  }
+  .sar-product-price {
+    font-size: 0.78rem;
+  }
+  .sar-product-actions .btn {
+    font-size: 0.72rem;
+    padding: 0.28rem 0.45rem;
+  }
+  .sar-staff-box {
+    padding: 1rem;
+  }
+}

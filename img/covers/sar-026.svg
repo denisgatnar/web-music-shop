@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Radiohead - OK Computer">
+  <rect width="480" height="480" fill="#2d3142"/>
+  
+        <rect x="44" y="90" width="392" height="58" fill="#4f5d75" opacity="0.85"/>
+        <rect x="44" y="156" width="392" height="42" fill="#ef8354" opacity="0.85"/>
+        <rect x="44" y="206" width="392" height="28" fill="#f8f9fa" opacity="0.22"/>
+        <rect x="44" y="242" width="392" height="16" fill="#f8f9fa" opacity="0.14"/>
+        <circle cx="352" cy="148" r="36" fill="#f8f9fa" opacity="0.92"/>
+        
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f8f9fa" opacity="0.68">SAR-026 · 1997</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f8f9fa" opacity="0.55">INDIE ROCK</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f8f9fa" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f8f9fa">OK Computer</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f8f9fa" opacity="0.78">Radiohead</text>
+</svg>

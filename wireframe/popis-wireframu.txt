@@ -1,0 +1,51 @@
+Struktura úvodní stránky na mobilním telefonu (shora dolů):
+
+1. Top bar
+   - Tmavý pruh přes celou šířku obrazovky se stručným sloganem obchodu
+     („Nezávislý obchod s deskami / Vinyl, CD a příslušenství“).
+
+2. Header & Search
+   - První řádek: vlevo logo/název projektu „Side A Records“, vpravo dvě
+     ohraničená tlačítka „Menu“ (otevírá vysouvací mobilní navigaci Offcanvas
+     se 7 položkami) a „Košík (0)“ (otevírá vysouvací košík s ukazatelem
+     dopravy zdarma).
+   - Druhý řádek: full-width vyhledávací pole („Hledat: Interpret, album nebo
+     vydavatelství“), které po odeslání přesměruje do katalogu s aktivním filtrem.
+
+3. Breadcrumb
+   - Nenápadná lišta pod hlavičkou ukazující aktuální polohu uživatele na webu
+     (na podstránkách např. Úvod / Katalog).
+
+4. Hlavní sekce – Vybraná kolekce (Hero / Bootstrap Carousel)
+   - Rámeček se střídajícími se snímky (3 slidy). Na mobilu je textová část
+     (štítek, výrazný nadpis, krátký popis a CTA tlačítko „Prohlédnout novinky“)
+     umístěna nad obrázkem s textovým překryvem. Pod sekcí jsou indikátory
+     a šipky pro přepínání.
+
+5. Nakupujte podle formátu 
+   - Dvousloupcová mřížka (2×2 na mobilu, 4×1 na desktopu) se 4 kategoriemi:
+     Vinyl LP, CD, Bazar a Příslušenství. Každá karta odkazuje na příslušnou
+     samostatnou HTML podstránku.
+
+6. Novinky 
+   - Nadpis sekce s odkazem „Zobrazit vše →“ a mřížka 2×2 na mobilu (4×1 na
+     desktopu) zobrazující aktuální tituly (Midnight Transit, Blue Hour,
+     Quiet Signals, Sunday Static) s obalem, názvem, interpretem, formátem,
+     cenou a tlačítky pro nákup i otevření detailu v modálním okně.
+
+7. Staff pick
+   - Zvýrazněný panel s obalem nahoře a textem pod ním (na desktopu vedle sebe)
+     věnovaný vybrané desce týdne (After the Rain – Harbor Quartet) a tlačítku
+     pro zobrazení podrobností (Modal).
+
+8. Doplňkové záložky a rychlé akce
+   - 4 přepínací záložky (Tipy podle žánru, Audiofilské reedice, Péče o vinyl,
+     Výkup sbírek) a pás odkazů s různými styly tlačítek a ikonami Bootstrap Icons.
+
+9. Newsletter
+   - Světle šedý pás přes celou šířku s krátkou výzvou, textovým polem pro
+     e-mail a tmavým tlačítkem „Odebírat“.
+
+10. Footer
+    - Tmavá patička s názvem obchodu, odkazy na informační podstránky
+      (O nás, Kontakt, Doprava a vrácení) a copyrightem.

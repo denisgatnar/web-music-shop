@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dobová vydání ze 70., 80. i 90. let a pečlivě vybrané bazarové kousky. Každý titul je u nás zpravidla jen v jednom až dvou kusech.">
+  <title>Bazar – použité LP &amp; CD | Drážka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Horní oznamovací lišta -->
+  <div class="sar-topbar">
+    <div class="container">
+      Nezávislý obchod s deskami <span class="sep">/</span> Vinyl, CD a příslušenství
+    </div>
+  </div>
+
+  <!-- Hlavička -->
+  <header class="sar-header">
+    <div class="container">
+      <!-- Desktop hlavička -->
+      <div class="d-none d-lg-block">
+        <div class="d-flex align-items-center justify-content-between gap-4 py-3">
+          <a href="index.html" class="sar-brand">
+            <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg>
+            <span>Drážka</span>
+          </a>
+
+          <form class="js-header-search flex-grow-1" style="max-width:480px;" role="search">
+            <div class="sar-search-group">
+              <span class="sar-search-label">Hledat</span>
+              <input type="search" class="sar-search-input" placeholder="Interpret, album nebo vydavatelství" aria-label="Hledat v katalogu">
+              <button type="submit" class="sar-search-btn" aria-label="Spustit vyhledávání">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="btn btn-link sar-account-link" data-bs-toggle="modal" data-bs-target="#accountModal">
+              <i class="bi bi-person"></i>Účet
+            </button>
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+              <i class="bi bi-bag"></i>Košík (<span class="js-cart-count">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <nav class="sar-nav-row d-flex flex-wrap align-items-center gap-4" aria-label="Hlavní navigace">
+          <a href="novinky.html" class="sar-nav-link"><i class="bi bi-stars"></i>Novinky</a>
+<a href="vinyl.html" class="sar-nav-link"><i class="bi bi-vinyl"></i>Vinyl LP</a>
+<a href="cd.html" class="sar-nav-link"><i class="bi bi-disc"></i>CD</a>
+<a href="bazar.html" class="sar-nav-link active" aria-current="page"><i class="bi bi-arrow-repeat"></i>Bazar</a>
+<a href="prislusenstvi.html" class="sar-nav-link"><i class="bi bi-speaker"></i>Příslušenství</a>
+<a href="katalog.html" class="sar-nav-link"><i class="bi bi-table"></i>Katalog</a>
+<a href="objednavka.html" class="sar-nav-link"><i class="bi bi-bag-check"></i>Objednávka</a>
+        </nav>
+      </div>
+
+      <!-- Mobilní hlavička -->
+      <div class="d-lg-none py-2">
+        <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
+          <a href="index.html" class="sar-brand fs-5">
+            <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg>
+            <span>Drážka</span>
+          </a>
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas">
+              Menu
+            </button>
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+              Košík (<span class="js-cart-count">0</span>)
+            </button>
+          </div>
+        </div>
+        <form class="js-header-search" role="search">
+          <div class="sar-search-group">
+            <span class="sar-search-label">Hledat</span>
+            <input type="search" class="sar-search-input" placeholder="Interpret, album nebo vydavatelství" aria-label="Hledat v katalogu">
+            <button type="submit" class="sar-search-btn" aria-label="Spustit vyhledávání">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  
+<div class="sar-breadcrumb-bar">
+  <div class="container">
+    <nav aria-label="Drobečková navigace">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Úvod</a></li><li class="breadcrumb-item active" aria-current="page">Bazar – použité LP &amp; CD</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+  <main>
+    
+<section class="sar-page-head">
+  <div class="container">
+    <span class="sar-kicker">Formát 03 · Prověřené rarity</span>
+    <h1>Bazar – použité LP &amp; CD</h1>
+    <p class="text-muted mb-0" style="max-width:44rem;">Dobová vydání ze 70., 80. i 90. let a pečlivě vybrané bazarové kousky. Každý titul je u nás zpravidla jen v jednom až dvou kusech.</p>
+  </div>
+</section>
+
+<section class="py-4">
+  <div class="container">
+    
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pb-3 mb-4 border-bottom">
+      <div class="d-flex flex-wrap gap-2">
+        <button type="button" class="sar-filter-btn js-cat-filter active" data-filter="ALL">Vše (13)</button>
+<button type="button" class="sar-filter-btn js-cat-filter" data-filter="Bazar LP">Bazar LP</button>
+<button type="button" class="sar-filter-btn js-cat-filter" data-filter="Bazar CD">Bazar CD</button>
+<button type="button" class="sar-filter-btn js-cat-filter" data-filter="NM">Stav NM</button>
+<button type="button" class="sar-filter-btn js-cat-filter" data-filter="VG+">Stav VG+</button>
+<button type="button" class="sar-filter-btn js-cat-filter" data-filter="VG">Stav VG</button>
+      </div>
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <span class="small text-muted">Zobrazeno: <strong id="visibleCount">13</strong></span>
+        <select id="catSortSelect" class="form-select form-select-sm" style="width:auto;" aria-label="Řazení">
+          <option value="default">Doporučené</option>
+          <option value="price-asc">Cena: od nejnižší</option>
+          <option value="price-desc">Cena: od nejvyšší</option>
+          <option value="year-desc">Rok vydání: nejnovější</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="categoryGrid" class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Dream Pop" data-condition="NM" data-price="450" data-year="2019">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-004">
+      <span class="sar-cover-badge used">NM</span>
+      <img src="img/covers/sar-004.svg" alt="June Assembly – Sunday Static" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-004">Sunday Static</h3>
+      <div class="sar-product-artist">June Assembly</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">450 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-004">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-004" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Classic Rock" data-condition="VG+" data-price="780" data-year="1977">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-013">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-013.svg" alt="Fleetwood Mac – Rumours" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-013">Rumours</h3>
+      <div class="sar-product-artist">Fleetwood Mac</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">780 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-013">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-013" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Jazz Rock" data-condition="VG+" data-price="920" data-year="1971">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-018">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-018.svg" alt="Blue Effect &amp; JOČR – Nová syntéza" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-018">Nová syntéza</h3>
+      <div class="sar-product-artist">Blue Effect &amp; JOČR</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">920 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-018">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-018" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Jazz / Funk" data-condition="VG" data-price="540" data-year="1974">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-023">
+      <span class="sar-cover-badge used">VG</span>
+      <img src="img/covers/sar-023.svg" alt="Herbie Hancock – Head Hunters" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-023">Head Hunters</h3>
+      <div class="sar-product-artist">Herbie Hancock</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">540 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-023">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-023" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Classic Rock" data-condition="VG+" data-price="850" data-year="1969">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-028">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-028.svg" alt="The Beatles – Abbey Road" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-028">Abbey Road</h3>
+      <div class="sar-product-artist">The Beatles</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">850 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-028">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-028" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar CD" data-genre="Jazz" data-condition="NM" data-price="190" data-year="1959">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-031">
+      <span class="sar-cover-badge used">NM</span>
+      <img src="img/covers/sar-031.svg" alt="The Dave Brubeck Quartet – Time Out" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-031">Time Out</h3>
+      <div class="sar-product-artist">The Dave Brubeck Quartet</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar CD</span>
+        <span class="sar-product-price">190 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-031">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-031" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar CD" data-genre="Elektronika" data-condition="VG+" data-price="230" data-year="1998">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-036">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-036.svg" alt="Boards of Canada – Music Has the Right to Children" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-036">Music Has the Right to Children</h3>
+      <div class="sar-product-artist">Boards of Canada</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar CD</span>
+        <span class="sar-product-price">230 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-036">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-036" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Hip-Hop" data-condition="VG+" data-price="690" data-year="1991">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-040">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-040.svg" alt="A Tribe Called Quest – The Low End Theory" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-040">The Low End Theory</h3>
+      <div class="sar-product-artist">A Tribe Called Quest</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">690 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-040">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-040" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Klasika" data-condition="NM" data-price="480" data-year="1990">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-042">
+      <span class="sar-cover-badge used">NM</span>
+      <img src="img/covers/sar-042.svg" alt="Česká filharmonie / R. Kubelík – Má vlast" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-042">Má vlast</h3>
+      <div class="sar-product-artist">Česká filharmonie / R. Kubelík</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">480 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-042">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-042" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="New Wave" data-condition="VG+" data-price="620" data-year="1980">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-044">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-044.svg" alt="Talking Heads – Remain in Light" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-044">Remain in Light</h3>
+      <div class="sar-product-artist">Talking Heads</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">620 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-044">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-044" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar LP" data-genre="Minimalismus" data-condition="VG+" data-price="430" data-year="1982">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-047">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-047.svg" alt="Philip Glass – Glassworks" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-047">Glassworks</h3>
+      <div class="sar-product-artist">Philip Glass</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar LP</span>
+        <span class="sar-product-price">430 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-047">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-047" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar CD" data-genre="Country / Blues" data-condition="VG+" data-price="180" data-year="1968">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-049">
+      <span class="sar-cover-badge used">VG+</span>
+      <img src="img/covers/sar-049.svg" alt="Johnny Cash – At Folsom Prison" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-049">At Folsom Prison</h3>
+      <div class="sar-product-artist">Johnny Cash</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar CD</span>
+        <span class="sar-product-price">180 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-049">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-049" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+<div class="col-6 col-md-4 col-lg-3 js-filter-item" data-format="Bazar CD" data-genre="Elektronika / Downtempo" data-condition="NM" data-price="210" data-year="2010">
+  <article class="sar-product-card">
+    <div class="sar-cover-wrap js-open-detail" data-sku="SAR-054">
+      <span class="sar-cover-badge used">NM</span>
+      <img src="img/covers/sar-054.svg" alt="Bonobo – Black Sands" loading="lazy">
+    </div>
+    <div class="sar-product-body">
+      <h3 class="sar-product-title js-open-detail" data-sku="SAR-054">Black Sands</h3>
+      <div class="sar-product-artist">Bonobo</div>
+      <div class="sar-product-meta">
+        <span class="text-muted">Bazar CD</span>
+        <span class="sar-product-price">210 Kč</span>
+      </div>
+      <div class="sar-product-actions">
+        <button type="button" class="btn btn-dark btn-sm flex-grow-1 js-add-cart" data-sku="SAR-054">
+          <i class="bi bi-bag-plus me-1"></i>Koupit
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-sm js-open-detail" data-sku="SAR-054" title="Zobrazit detail">
+          <i class="bi bi-eye"></i>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+    </div>
+    
+<div class="mt-5">
+  <h2 class="h5 fw-bold mb-3">Hodnocení stavu použitých desek (Goldmine standard)</h2>
+  <ul class="nav nav-tabs sar-tabs" id="goldmineTabs" role="tablist">
+    <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#gm-table" type="button" role="tab"><i class="bi bi-award me-1"></i>Stupnice hodnocení</button></li>
+    <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#gm-clean" type="button" role="tab"><i class="bi bi-stars me-1"></i>Ultrazvukové čištění</button></li>
+    <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#gm-sell" type="button" role="tab"><i class="bi bi-arrow-left-right me-1"></i>Jak probíhá výkup</button></li>
+  </ul>
+  <div class="tab-content sar-tab-pane">
+    <div class="tab-pane fade show active" id="gm-table" role="tabpanel">
+      <div class="table-responsive">
+        <table class="table table-sm table-bordered bg-white mb-0 small">
+          <thead class="table-light">
+            <tr><th>Zkratka</th><th>Název</th><th>Stav nosiče</th><th>Zvukový projev</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>M</strong></td><td>Mint (Nová)</td><td>Nehraná, zapečetěná z výroby.</td><td>Bezchybný, čistý zvuk.</td></tr>
+            <tr><td><strong>NM</strong></td><td>Near Mint</td><td>Jako nová, bez viditelných škrábanců.</td><td>Hraje čistě bez šumu a praskání.</td></tr>
+            <tr><td><strong>VG+</strong></td><td>Very Good Plus</td><td>Drobné povrchové vlásenky po vytažení z obalu.</td><td>Velmi dobrý zvuk, minimální šelest v tichu.</td></tr>
+            <tr><td><strong>VG</strong></td><td>Very Good</td><td>Viditelnější známky hraní a běžná patina obalu.</td><td>Nepřeskakuje, v tichých pasážích jemné praskání.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="tab-pane fade small" id="gm-clean" role="tabpanel">
+      Každé bazarové LP před vystavením do prodeje prochází 10minutovou lázní v ultrazvukové pračce s destilovanou vodou a dostává nový antistatický vnitřní obal zdarma.
+    </div>
+    <div class="tab-pane fade small" id="gm-sell" role="tabpanel">
+      Seznam desek k prodeji nám můžete poslat přes <a href="objednavka.html" class="fw-semibold text-dark">poptávkový formulář</a> nebo donést osobně na prodejnu v Ostravě. Ocenění připravíme do 48 hodin.
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+  </main>
+
+  
+<section class="sar-newsletter" aria-labelledby="newsletterHeading">
+  <div class="container">
+    <div class="row align-items-center g-3">
+      <div class="col-lg-6">
+        <h2 id="newsletterHeading" class="h4 fw-bold mb-1" style="letter-spacing:-0.02em;">Získejte další drop jako první</h2>
+        <p class="text-muted small mb-0">Nová vydání, doplnění limitovaných edic a týdenní tipy týmu přímo do e-mailu.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="js-newsletter-form d-flex gap-2 justify-content-lg-end">
+          <label for="newsletterEmail" class="visually-hidden">E-mailová adresa</label>
+          <input id="newsletterEmail" type="email" class="form-control bg-white" style="max-width:340px;" placeholder="vas@email.cz" required>
+          <button type="submit" class="btn btn-dark px-4 text-nowrap">Odebírat</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Patička -->
+  <footer class="sar-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center justify-content-between">
+        <div class="col-md-5">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-white fw-bold fs-6 mb-2">
+            <i class="bi bi-vinyl-fill"></i> Drážka
+          </a>
+          <p class="sar-footer-muted mb-0">Nezávislý obchod s vinylovými deskami, CD a příslušenstvím. Pečlivý výběr nových i bazarových titulů od roku 2018.</p>
+        </div>
+        <div class="col-md-7 text-md-end">
+          <div class="d-flex flex-wrap gap-3 gap-md-4 justify-content-md-end mb-2">
+            <a href="o-nas.html"><i class="bi bi-info-circle me-1"></i>O nás</a>
+            <a href="kontakt.html"><i class="bi bi-envelope me-1"></i>Kontakt</a>
+            <a href="doprava.html"><i class="bi bi-truck me-1"></i>Doprava a vrácení</a>
+            <a href="katalog.html"><i class="bi bi-table me-1"></i>Kompletní katalog</a>
+            <a href="objednavka.html"><i class="bi bi-bag-check me-1"></i>Objednávka</a>
+          </div>
+          <div class="sar-footer-muted">&copy; 2026 Drážka · Semestrální projekt - konceptualní web</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobilní menu (Offcanvas) -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenuOffcanvas" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="mobileMenuLabel">
+        <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg> Drážka
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Zavřít"></button>
+    </div>
+    <div class="offcanvas-body p-0 d-flex flex-column">
+      <div class="list-group list-group-flush">
+        <a href="index.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3">
+          <span><i class="bi bi-house me-2"></i>Úvod</span>
+          <i class="bi bi-chevron-right small opacity-50"></i>
+        </a>
+        <a href="novinky.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-stars me-2"></i>Novinky</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="vinyl.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-vinyl me-2"></i>Vinyl LP</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="cd.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-disc me-2"></i>CD</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="bazar.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3 active bg-dark border-dark text-white"><span><i class="bi bi-arrow-repeat me-2"></i>Bazar</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="prislusenstvi.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-speaker me-2"></i>Příslušenství</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="katalog.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-table me-2"></i>Katalog</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="objednavka.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-bag-check me-2"></i>Objednávka</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+      </div>
+      <div class="p-3 mt-auto border-top bg-light">
+        <div class="d-grid gap-2 mb-3">
+          <button type="button" class="btn btn-outline-dark btn-sm" data-bs-dismiss="offcanvas" data-bs-toggle="modal" data-bs-target="#accountModal">
+            <i class="bi bi-person me-1"></i>Přihlásit se k účtu
+          </button>
+        </div>
+        <div class="d-flex flex-wrap gap-3 small">
+          <a href="o-nas.html" class="text-dark text-decoration-none">O nás</a>
+          <a href="kontakt.html" class="text-dark text-decoration-none">Kontakt</a>
+          <a href="doprava.html" class="text-dark text-decoration-none">Doprava a vrácení</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Košík (Offcanvas) -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel">
+        <i class="bi bi-bag me-2"></i>Váš košík (<span class="js-cart-count">0</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Zavřít"></button>
+    </div>
+    <div class="px-3 py-2 bg-light border-bottom">
+      <div id="freeShippingMsg" class="small mb-1">Do dopravy zdarma zbývá <strong>1&nbsp;500 Kč</strong>.</div>
+      <div class="progress" style="height:6px;">
+        <div id="freeShippingBar" class="progress-bar bg-dark" role="progressbar" style="width:0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1"></div>
+      <div id="cartSummaryBlock" class="border-top pt-3 mt-3 d-none">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="text-muted">Mezisoučet</span>
+          <strong id="cartSubtotal" class="fs-5">0 Kč</strong>
+        </div>
+        <p class="small text-muted mb-3">Dopravu a slevový kód (např. <code>VINYL10</code>) zadáte v objednávkovém formuláři.</p>
+        <div class="d-grid gap-2">
+          <a href="objednavka.html" class="btn btn-dark">
+            <i class="bi bi-arrow-right-circle me-1"></i>Přejít k objednávce
+          </a>
+          <button type="button" id="clearCartBtn" class="btn btn-outline-secondary btn-sm">
+            <i class="bi bi-trash me-1"></i>Vyprázdnit košík
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Detail desky / položky -->
+  <div class="modal fade" id="recordDetailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-1">
+        <div class="modal-header border-bottom">
+          <div>
+            <span id="detailSku" class="sar-kicker mb-0">SAR-001</span>
+            <h2 class="modal-title h4 fw-bold" id="detailTitle">Název alba</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-5">
+              <img id="detailImg" src="img/covers/sar-001.svg" alt="Obal alba" class="img-fluid border w-100">
+              <div class="mt-3 d-flex justify-content-between align-items-center">
+                <span id="detailStock"></span>
+                <span id="detailPrice" class="fs-4 fw-bold">690 Kč</span>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div id="detailArtist" class="h5 text-muted mb-2">Interpret</div>
+              <p id="detailDesc" class="mb-3"></p>
+
+              <table class="table table-sm table-bordered small mb-3">
+                <tbody>
+                  <tr><th class="bg-light" style="width:38%;">Žánr</th><td id="detailGenre">–</td></tr>
+                  <tr><th class="bg-light">Rok vydání</th><td id="detailYear">–</td></tr>
+                  <tr><th class="bg-light">Vydavatelství</th><td id="detailLabel">–</td></tr>
+                  <tr><th class="bg-light">Stav (Goldmine)</th><td id="detailCondition">–</td></tr>
+                  <tr><th class="bg-light">Provedení</th><td id="detailPressing">–</td></tr>
+                </tbody>
+              </table>
+
+              <div id="detailTracklistWrap">
+                <h3 class="h6 fw-bold text-uppercase mb-2" style="letter-spacing:0.06em;">Seznam skladeb (Tracklist)</h3>
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="small fw-semibold text-muted mb-1">Strana A / Disk 1</div>
+                    <ul id="detailTracksA" class="list-group list-group-flush"></ul>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="small fw-semibold text-muted mb-1">Strana B / Disk 2</div>
+                    <ul id="detailTracksB" class="list-group list-group-flush"></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer bg-light">
+          <a id="detailOrderLink" href="objednavka.html" class="btn btn-outline-dark">
+            <i class="bi bi-pencil-square me-1"></i>Rychlá objednávka
+          </a>
+          <button type="button" id="detailAddToCartBtn" class="btn btn-dark js-add-cart" data-sku="SAR-001">
+            <i class="bi bi-bag-plus me-1"></i>Přidat do košíku
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Zákaznický účet -->
+  <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-1">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="accountModalLabel"><i class="bi bi-person-circle me-2"></i>Zákaznický účet</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="nav nav-tabs mb-3" id="accountTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active text-dark" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-pane" type="button" role="tab">Přihlášení</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark" id="reg-tab" data-bs-toggle="tab" data-bs-target="#reg-pane" type="button" role="tab">Registrace</button>
+            </li>
+          </ul>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="login-pane" role="tabpanel">
+              <form id="accountLoginForm">
+                <div class="mb-3">
+                  <label for="loginEmail" class="form-label small fw-semibold">E-mail</label>
+                  <input type="email" id="loginEmail" class="form-control" placeholder="jan.novak@email.cz" required>
+                </div>
+                <div class="mb-3">
+                  <label for="loginPass" class="form-label small fw-semibold">Heslo</label>
+                  <input type="password" id="loginPass" class="form-control" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">Přihlásit se</button>
+              </form>
+            </div>
+            <div class="tab-pane fade" id="reg-pane" role="tabpanel">
+              <form id="accountRegForm">
+                <div class="mb-3">
+                  <label for="regName" class="form-label small fw-semibold">Celé jméno</label>
+                  <input type="text" id="regName" class="form-control" placeholder="Jan Novák" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regEmail" class="form-label small fw-semibold">E-mail</label>
+                  <input type="email" id="regEmail" class="form-control" placeholder="jan.novak@email.cz" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regPass" class="form-label small fw-semibold">Heslo</label>
+                  <input type="password" id="regPass" class="form-control" minlength="6" placeholder="Min. 6 znaků" required>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">Vytvořit účet</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast kontejner -->
+  <div id="sarToastContainer" class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index:1090;"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const btns = document.querySelectorAll('.js-cat-filter');
+  const sortSel = document.getElementById('catSortSelect');
+  const grid = document.getElementById('categoryGrid');
+  const countEl = document.getElementById('visibleCount');
+  if (!grid) return;
+
+  let activeFilter = 'ALL';
+
+  function applyFilterAndSort() {
+    const items = Array.from(grid.querySelectorAll('.js-filter-item'));
+    let visible = 0;
+    items.forEach(el => {
+      const fType = el.dataset.format || '';
+      const genre = el.dataset.genre || '';
+      const cond = el.dataset.condition || '';
+      const match = activeFilter === 'ALL'
+        || fType === activeFilter
+        || genre.toLowerCase().includes(activeFilter.toLowerCase())
+        || cond === activeFilter;
+      el.classList.toggle('d-none', !match);
+      if (match) visible++;
+    });
+
+    if (sortSel) {
+      const mode = sortSel.value;
+      const sorted = items.sort((a, b) => {
+        if (mode === 'price-asc') return Number(a.dataset.price) - Number(b.dataset.price);
+        if (mode === 'price-desc') return Number(b.dataset.price) - Number(a.dataset.price);
+        if (mode === 'year-desc') return Number(b.dataset.year) - Number(a.dataset.year);
+        return 0;
+      });
+      sorted.forEach(el => grid.appendChild(el));
+    }
+    if (countEl) countEl.textContent = visible;
+  }
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', function () {
+      btns.forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      activeFilter = this.dataset.filter;
+      applyFilterAndSort();
+    });
+  });
+
+  if (sortSel) sortSel.addEventListener('change', applyFilterAndSort);
+});
+</script>
+
+</body>
+</html>

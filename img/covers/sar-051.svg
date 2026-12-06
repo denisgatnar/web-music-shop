@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Tereza Dvořáková - Static &amp; Silence">
+  <rect width="480" height="480" fill="#222725"/>
+  <rect x="46" y="166" width="11" height="89" fill="#c8b273" opacity="0.9"/>
+<rect x="68" y="147" width="11" height="126" fill="#f0efe9" opacity="0.55"/>
+<rect x="90" y="138" width="11" height="144" fill="#f0efe9" opacity="0.55"/>
+<rect x="112" y="140" width="11" height="141" fill="#f0efe9" opacity="0.55"/>
+<rect x="134" y="152" width="11" height="117" fill="#f0efe9" opacity="0.55"/>
+<rect x="156" y="172" width="11" height="77" fill="#c8b273" opacity="0.9"/>
+<rect x="178" y="189" width="11" height="43" fill="#f0efe9" opacity="0.55"/>
+<rect x="200" y="165" width="11" height="90" fill="#f0efe9" opacity="0.55"/>
+<rect x="222" y="147" width="11" height="126" fill="#f0efe9" opacity="0.55"/>
+<rect x="244" y="138" width="11" height="144" fill="#f0efe9" opacity="0.55"/>
+<rect x="266" y="140" width="11" height="141" fill="#c8b273" opacity="0.9"/>
+<rect x="288" y="152" width="11" height="116" fill="#f0efe9" opacity="0.55"/>
+<rect x="310" y="172" width="11" height="76" fill="#f0efe9" opacity="0.55"/>
+<rect x="332" y="188" width="11" height="44" fill="#f0efe9" opacity="0.55"/>
+<rect x="354" y="165" width="11" height="91" fill="#f0efe9" opacity="0.55"/>
+<rect x="376" y="147" width="11" height="127" fill="#c8b273" opacity="0.9"/>
+<rect x="398" y="138" width="11" height="144" fill="#f0efe9" opacity="0.55"/>
+<rect x="420" y="140" width="11" height="140" fill="#f0efe9" opacity="0.55"/>
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f0efe9" opacity="0.68">SAR-051 · 2026</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f0efe9" opacity="0.55">INDIE FOLK</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f0efe9" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f0efe9">Static &amp; Silence</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f0efe9" opacity="0.78">Tereza Dvořáková</text>
+</svg>

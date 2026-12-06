@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Komplexní responzivní objednávkový a poptávkový formulář Drážka.">
+  <title>Objednávka &amp; poptávka | Drážka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Horní oznamovací lišta -->
+  <div class="sar-topbar">
+    <div class="container">
+      Nezávislý obchod s deskami <span class="sep">/</span> Vinyl, CD a příslušenství
+    </div>
+  </div>
+
+  <!-- Hlavička  -->
+  <header class="sar-header">
+    <div class="container">
+      <!-- Desktop hlavička -->
+      <div class="d-none d-lg-block">
+        <div class="d-flex align-items-center justify-content-between gap-4 py-3">
+          <a href="index.html" class="sar-brand">
+            <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg>
+            <span>Drážka</span>
+          </a>
+
+          <form class="js-header-search flex-grow-1" style="max-width:480px;" role="search">
+            <div class="sar-search-group">
+              <span class="sar-search-label">Hledat</span>
+              <input type="search" class="sar-search-input" placeholder="Interpret, album nebo vydavatelství" aria-label="Hledat v katalogu">
+              <button type="submit" class="sar-search-btn" aria-label="Spustit vyhledávání">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="btn btn-link sar-account-link" data-bs-toggle="modal" data-bs-target="#accountModal">
+              <i class="bi bi-person"></i>Účet
+            </button>
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+              <i class="bi bi-bag"></i>Košík (<span class="js-cart-count">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <nav class="sar-nav-row d-flex flex-wrap align-items-center gap-4" aria-label="Hlavní navigace">
+          <a href="novinky.html" class="sar-nav-link"><i class="bi bi-stars"></i>Novinky</a>
+<a href="vinyl.html" class="sar-nav-link"><i class="bi bi-vinyl"></i>Vinyl LP</a>
+<a href="cd.html" class="sar-nav-link"><i class="bi bi-disc"></i>CD</a>
+<a href="bazar.html" class="sar-nav-link"><i class="bi bi-arrow-repeat"></i>Bazar</a>
+<a href="prislusenstvi.html" class="sar-nav-link"><i class="bi bi-speaker"></i>Příslušenství</a>
+<a href="katalog.html" class="sar-nav-link"><i class="bi bi-table"></i>Katalog</a>
+<a href="objednavka.html" class="sar-nav-link active" aria-current="page"><i class="bi bi-bag-check"></i>Objednávka</a>
+        </nav>
+      </div>
+
+      <!-- Mobilní hlavička -->
+      <div class="d-lg-none py-2">
+        <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
+          <a href="index.html" class="sar-brand fs-5">
+            <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg>
+            <span>Drážka</span>
+          </a>
+          <div class="d-flex align-items-center gap-2">
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas">
+              Menu
+            </button>
+            <button type="button" class="sar-header-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+              Košík (<span class="js-cart-count">0</span>)
+            </button>
+          </div>
+        </div>
+        <form class="js-header-search" role="search">
+          <div class="sar-search-group">
+            <span class="sar-search-label">Hledat</span>
+            <input type="search" class="sar-search-input" placeholder="Interpret, album nebo vydavatelství" aria-label="Hledat v katalogu">
+            <button type="submit" class="sar-search-btn" aria-label="Spustit vyhledávání">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  
+<div class="sar-breadcrumb-bar">
+  <div class="container">
+    <nav aria-label="Drobečková navigace">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Úvod</a></li><li class="breadcrumb-item active" aria-current="page">Objednávka</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+  <main>
+    
+<section class="sar-page-head">
+  <div class="container">
+    <span class="sar-kicker">Komplexní responzivní formulář · 20 polí</span>
+    <h1>Objednávka &amp; poptávka desky</h1>
+    <p class="text-muted mb-0" style="max-width:46rem;">Dokončete objednávku položek z košíku, vyberte konkrétní titul z katalogu nebo nám pošlete individuální poptávku či nabídku výkupu.</p>
+  </div>
+</section>
+
+<section class="py-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-8">
+        <form id="comprehensiveOrderForm" class="needs-validation" novalidate>
+
+          <!-- Sekce 1: Kontaktní údaje -->
+          <div class="sar-form-section">
+            <h2 class="sar-form-section-title"><i class="bi bi-person-badge"></i>1. Kontaktní údaje</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="fFirstName" class="form-label fw-semibold small">Jméno <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fFirstName" name="firstName" placeholder="Např. Jan" required>
+                <div class="invalid-feedback">Zadejte prosím své jméno.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="fLastName" class="form-label fw-semibold small">Příjmení <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fLastName" name="lastName" placeholder="Např. Novák" required>
+                <div class="invalid-feedback">Zadejte prosím své příjmení.</div>
+              </div>
+              <div class="col-md-4">
+                <label for="fUsername" class="form-label fw-semibold small">Zákaznická přezdívka</label>
+                <div class="input-group">
+                  <span class="input-group-text" id="addonAt">@</span>
+                  <input type="text" class="form-control" id="fUsername" name="username" placeholder="jannovak" aria-describedby="addonAt">
+                </div>
+              </div>
+              <div class="col-md-4">
+                <label for="fEmail" class="form-label fw-semibold small">E-mail <span class="text-danger">*</span></label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                  <input type="email" class="form-control" id="fEmail" name="email" placeholder="jan@email.cz" required>
+                  <div class="invalid-feedback">Zadejte platný e-mail.</div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <label for="fPhone" class="form-label fw-semibold small">Telefon <span class="text-danger">*</span></label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text">+420</span>
+                  <input type="tel" class="form-control" id="fPhone" name="phone" placeholder="777 123 456" pattern="[0-9 ]{9,13}" required>
+                  <div class="invalid-feedback">Zadejte 9místné telefonní číslo.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sekce 2: Doručovací adresa -->
+          <div class="sar-form-section">
+            <h2 class="sar-form-section-title"><i class="bi bi-geo-alt"></i>2. Doručovací adresa</h2>
+            <div class="row g-3">
+              <div class="col-md-8">
+                <label for="fStreet" class="form-label fw-semibold small">Ulice a číslo popisné <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fStreet" name="street" placeholder="Nádražní 42" required>
+                <div class="invalid-feedback">Vyplňte ulici a číslo popisné.</div>
+              </div>
+              <div class="col-md-4">
+                <label for="fZip" class="form-label fw-semibold small">PSČ <span class="text-danger">*</span></label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text">PSČ</span>
+                  <input type="text" class="form-control" id="fZip" name="zip" placeholder="702 00" pattern="[0-9]{3} ?[0-9]{2}" required>
+                  <div class="invalid-feedback">Formát např. 702 00.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="fCity" class="form-label fw-semibold small">Město <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fCity" name="city" placeholder="Ostrava" required>
+                <div class="invalid-feedback">Zadejte město.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="fCountry" class="form-label fw-semibold small">Země doručení <span class="text-danger">*</span></label>
+                <select class="form-select" id="fCountry" name="country" required>
+                  <option value="Česká republika" selected>Česká republika</option>
+                  <option value="Slovensko">Slovensko (+90 Kč)</option>
+                  <option value="Polsko">Polsko (+110 Kč)</option>
+                  <option value="Německo">Německo (+160 Kč)</option>
+                  <option value="Rakousko">Rakousko (+160 Kč)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sekce 3: Výběr desky, formát a parametry -->
+          <div class="sar-form-section">
+            <h2 class="sar-form-section-title"><i class="bi bi-vinyl"></i>3. Specifikace objednávky / poptávky</h2>
+            <div class="row g-3">
+              <div class="col-md-8">
+                <label for="fRecordSelect" class="form-label fw-semibold small">Vybraný titul z katalogu</label>
+                <select class="form-select" id="fRecordSelect" name="selectedSku">
+                  <option value="CART">Použít položky z košíku / individuální poptávka</option>
+                  <option value="SAR-001">SAR-001 – The Night Lines: Midnight Transit (Vinyl LP, 690 Kč)</option>
+<option value="SAR-002">SAR-002 – Mara Vale: Blue Hour (CD, 370 Kč)</option>
+<option value="SAR-003">SAR-003 – Coast Circuit: Quiet Signals (Vinyl LP, 640 Kč)</option>
+<option value="SAR-004">SAR-004 – June Assembly: Sunday Static (Bazar LP, 450 Kč)</option>
+<option value="SAR-005">SAR-005 – Harbor Quartet: After the Rain (Vinyl LP, 590 Kč)</option>
+<option value="SAR-006">SAR-006 – Miles Davis: Kind of Blue (Reedice) (Vinyl LP, 790 Kč)</option>
+<option value="SAR-007">SAR-007 – Karel Novotný Trio: Solaris Echoes (Vinyl LP, 620 Kč)</option>
+<option value="SAR-008">SAR-008 – Sora Takahashi: Amber Waves (Vinyl LP, 740 Kč)</option>
+<option value="SAR-009">SAR-009 – The Monoliths: Concrete Gardens (Vinyl LP, 820 Kč)</option>
+<option value="SAR-010">SAR-010 – Darius Cole: Velvet Groove (Vinyl LP, 670 Kč)</option>
+<option value="SAR-011">SAR-011 – Elsa Lindholm: Northern Drift (CD, 340 Kč)</option>
+<option value="SAR-012">SAR-012 – Martin Král: Tape Loops Vol. 3 (CD, 320 Kč)</option>
+<option value="SAR-013">SAR-013 – Fleetwood Mac: Rumours (Bazar LP, 780 Kč)</option>
+<option value="SAR-014">SAR-014 – Pink Floyd: The Dark Side of the Moon (Vinyl LP, 890 Kč)</option>
+<option value="SAR-015">SAR-015 – Daft Punk: Discovery (Vinyl LP, 860 Kč)</option>
+<option value="SAR-016">SAR-016 – John Coltrane: A Love Supreme (Vinyl LP, 940 Kč)</option>
+<option value="SAR-017">SAR-017 – Flamengo: Kuře v hodinkách (Vinyl LP, 680 Kč)</option>
+<option value="SAR-018">SAR-018 – Blue Effect &amp; JOČR: Nová syntéza (Bazar LP, 920 Kč)</option>
+<option value="SAR-019">SAR-019 – Various Artists: Late Night Tales: Kyoto (CD, 490 Kč)</option>
+<option value="SAR-020">SAR-020 – Portishead: Dummy (Vinyl LP, 720 Kč)</option>
+<option value="SAR-021">SAR-021 – Massive Attack: Mezzanine (CD, 290 Kč)</option>
+<option value="SAR-022">SAR-022 – Hollow Pines: Paper Cities (Vinyl LP, 560 Kč)</option>
+<option value="SAR-023">SAR-023 – Herbie Hancock: Head Hunters (Bazar LP, 540 Kč)</option>
+<option value="SAR-024">SAR-024 – Madvillain: Madvillainy (Vinyl LP, 790 Kč)</option>
+<option value="SAR-025">SAR-025 – Radiohead: In Rainbows (Vinyl LP, 760 Kč)</option>
+<option value="SAR-026">SAR-026 – Radiohead: OK Computer (CD, 440 Kč)</option>
+<option value="SAR-027">SAR-027 – Brian Eno: Ambient 1: Music for Airports (Vinyl LP, 690 Kč)</option>
+<option value="SAR-028">SAR-028 – The Beatles: Abbey Road (Bazar LP, 850 Kč)</option>
+<option value="SAR-029">SAR-029 – Marvin Gaye: What&#x27;s Going On (Vinyl LP, 710 Kč)</option>
+<option value="SAR-030">SAR-030 – Stevie Wonder: Songs in the Key of Life (CD, 420 Kč)</option>
+<option value="SAR-031">SAR-031 – The Dave Brubeck Quartet: Time Out (Bazar CD, 190 Kč)</option>
+<option value="SAR-032">SAR-032 – Joy Division: Unknown Pleasures (Vinyl LP, 730 Kč)</option>
+<option value="SAR-033">SAR-033 – My Bloody Valentine: Loveless (Vinyl LP, 890 Kč)</option>
+<option value="SAR-034">SAR-034 – Slowdive: Souvlaki (CD, 280 Kč)</option>
+<option value="SAR-035">SAR-035 – Aphex Twin: Selected Ambient Works 85-92 (Vinyl LP, 780 Kč)</option>
+<option value="SAR-036">SAR-036 – Boards of Canada: Music Has the Right to Children (Bazar CD, 230 Kč)</option>
+<option value="SAR-037">SAR-037 – Joni Mitchell: Blue (Vinyl LP, 720 Kč)</option>
+<option value="SAR-038">SAR-038 – Nick Drake: Pink Moon (Vinyl LP, 740 Kč)</option>
+<option value="SAR-039">SAR-039 – Nas: Illmatic (Vinyl LP, 640 Kč)</option>
+<option value="SAR-040">SAR-040 – A Tribe Called Quest: The Low End Theory (Bazar LP, 690 Kč)</option>
+<option value="SAR-041">SAR-041 – Glenn Gould: Goldberg Variations (1981) (CD, 460 Kč)</option>
+<option value="SAR-042">SAR-042 – Česká filharmonie / R. Kubelík: Má vlast (Bazar LP, 480 Kč)</option>
+<option value="SAR-043">SAR-043 – The Velvet Underground: The Velvet Underground &amp; Nico (Vinyl LP, 750 Kč)</option>
+<option value="SAR-044">SAR-044 – Talking Heads: Remain in Light (Bazar LP, 620 Kč)</option>
+<option value="SAR-045">SAR-045 – Björk: Vespertine (CD, 310 Kč)</option>
+<option value="SAR-046">SAR-046 – Nujabes: Modal Soul (Vinyl LP, 1 090 Kč)</option>
+<option value="SAR-047">SAR-047 – Philip Glass: Glassworks (Bazar LP, 430 Kč)</option>
+<option value="SAR-048">SAR-048 – Stan Getz &amp; João Gilberto: Getz / Gilberto (Vinyl LP, 840 Kč)</option>
+<option value="SAR-049">SAR-049 – Johnny Cash: At Folsom Prison (Bazar CD, 180 Kč)</option>
+<option value="SAR-050">SAR-050 – Stevie Ray Vaughan: Texas Flood (Vinyl LP, 680 Kč)</option>
+<option value="SAR-051">SAR-051 – Tereza Dvořáková: Static &amp; Silence (CD, 350 Kč)</option>
+<option value="SAR-052">SAR-052 – Red Valley Band: Copper Horizon (Vinyl LP, 650 Kč)</option>
+<option value="SAR-053">SAR-053 – Nick Drake: Complete Studio Albums 1970–1975 (CD, 790 Kč)</option>
+<option value="SAR-054">SAR-054 – Bonobo: Black Sands (Bazar CD, 210 Kč)</option>
+<option value="SAR-055">SAR-055 – Air: Moon Safari (Vinyl LP, 710 Kč)</option>
+                </select>
+                <div class="form-text">Můžete vybrat konkrétní desku, nebo objednat obsah svého košíku vpravo.</div>
+              </div>
+              <div class="col-md-4">
+                <label for="fQty" class="form-label fw-semibold small">Počet kusů</label>
+                <div class="input-group">
+                  <input type="number" class="form-control" id="fQty" name="qty" min="1" max="20" value="1">
+                  <span class="input-group-text">ks</span>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <span class="form-label fw-semibold small d-block">Typ požadavku / preferovaný formát <span class="text-danger">*</span></span>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="formatPref" id="fmtLp" value="Vinyl LP (180g)" checked required>
+                  <label class="form-check-label small" for="fmtLp">Vinyl LP (nový / 180g reedice)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="formatPref" id="fmtCd" value="CD / Box set">
+                  <label class="form-check-label small" for="fmtCd">CD album / Deluxe Box set</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="formatPref" id="fmtUsed" value="Bazarová rarita">
+                  <label class="form-check-label small" for="fmtUsed">Bazarový výlisek (Goldmine)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="formatPref" id="fmtBuyback" value="Nabídka výkupu sbírky">
+                  <label class="form-check-label small" for="fmtBuyback">Nabízím vlastní desky k výkupu</label>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <span class="form-label fw-semibold small d-block">Způsob dopravy <span class="text-danger">*</span></span>
+                <div class="form-check">
+                  <input class="form-check-input js-ship-radio" type="radio" name="shipping" id="shipZasilkovna" value="Zásilkovna výdejní místo" data-fee="89" checked required>
+                  <label class="form-check-label small" for="shipZasilkovna">Zásilkovna – výdejní místo (89 Kč)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input js-ship-radio" type="radio" name="shipping" id="shipPpl" value="PPL kurýr na adresu" data-fee="129">
+                  <label class="form-check-label small" for="shipPpl">PPL kurýr na adresu (129 Kč)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input js-ship-radio" type="radio" name="shipping" id="shipPickup" value="Osobní odběr (Ostrava)" data-fee="0">
+                  <label class="form-check-label small" for="shipPickup">Osobní odběr na prodejně v Ostravě (Zdarma)</label>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <label for="fPayment" class="form-label fw-semibold small">Způsob platby <span class="text-danger">*</span></label>
+                <select class="form-select" id="fPayment" name="payment" required>
+                  <option value="Platební karta online">Platební karta online</option>
+                  <option value="Apple Pay / Google Pay">Apple Pay / Google Pay</option>
+                  <option value="Bankovní převod (QR)">Bankovní převod (QR)</option>
+                  <option value="Dobírka (+39 Kč)">Dobírka (+39 Kč)</option>
+                </select>
+              </div>
+
+              <div class="col-md-4">
+                <label for="fPromo" class="form-label fw-semibold small">Slevový kód</label>
+                <div class="input-group">
+                  <input type="text" class="form-control text-uppercase" id="fPromo" name="promo" placeholder="VINYL10">
+                  <button class="btn btn-outline-dark" type="button" id="applyPromoBtn">Ověřit</button>
+                </div>
+                <div id="promoMsg" class="form-text">Zkuste kód <code>VINYL10</code> (−10 %).</div>
+              </div>
+
+              <div class="col-md-4">
+                <label for="fBudget" class="form-label fw-semibold small">Orientační rozpočet</label>
+                <div class="input-group">
+                  <input type="number" class="form-control" id="fBudget" name="budget" min="0" step="50" placeholder="1500">
+                  <span class="input-group-text">Kč</span>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="fDate" class="form-label fw-semibold small">Preferované datum odeslání / odběru</label>
+                <input type="date" class="form-control" id="fDate" name="preferredDate">
+              </div>
+
+              <div class="col-md-6">
+                <span class="form-label fw-semibold small d-block">Doplňkové služby</span>
+                <div class="form-check">
+                  <input class="form-check-input js-extra-chk" type="checkbox" id="chkClean" name="extras" value="Ultrazvukové vyčištění (+49 Kč)" data-fee="49">
+                  <label class="form-check-label small" for="chkClean">Ultrazvukové vyčištění LP (+49 Kč)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input js-extra-chk" type="checkbox" id="chkSleeve" name="extras" value="Antistatický obal mimo přebal (0 Kč)" data-fee="0" checked>
+                  <label class="form-check-label small" for="chkSleeve">Zabalit vinyl mimo vnější přebal proti poškození (Zdarma)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input js-extra-chk" type="checkbox" id="chkGift" name="extras" value="Dárkové balení (+79 Kč)" data-fee="79">
+                  <label class="form-check-label small" for="chkGift">Dárkové balení s věnováním (+79 Kč)</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sekce 4: Poznámka a souhlasy -->
+          <div class="sar-form-section">
+            <h2 class="sar-form-section-title"><i class="bi bi-chat-left-text"></i>4. Poznámka a potvrzení</h2>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between">
+                <label for="fNote" class="form-label fw-semibold small">Poznámka k objednávce / seznam desek k výkupu</label>
+                <span class="small text-muted"><span id="noteCharCount">0</span> / 500 znaků</span>
+              </div>
+              <textarea class="form-control" id="fNote" name="note" rows="4" maxlength="500" placeholder="Např. text věnování, preferované vydání, dotaz ke stavu bazarové desky nebo seznam titulů k výkupu…"></textarea>
+            </div>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="chkNewsletter" name="newsletter">
+              <label class="form-check-label small" for="chkNewsletter">Chci dostávat týdenní přehled novinek a limitovaných edic e-mailem.</label>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="chkTerms" required>
+              <label class="form-check-label small" for="chkTerms">
+                Souhlasím s <a href="doprava.html" class="text-dark fw-semibold">obchodními podmínkami</a> a zpracováním osobních údajů pro vyřízení objednávky. <span class="text-danger">*</span>
+              </label>
+              <div class="invalid-feedback">Pro uložení formuláře musíte potvrdit souhlas s podmínkami.</div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button type="submit" class="btn btn-dark btn-lg px-5">
+                <i class="bi bi-check2-circle me-2"></i>Uložit (Save)
+              </button>
+              <button type="reset" class="btn btn-outline-secondary btn-lg">
+                <i class="bi bi-arrow-counterclockwise me-1"></i>Vymazat formulář
+              </button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Pravý sloupec: živý souhrn -->
+      <div class="col-lg-4">
+        <div class="border p-4 bg-light position-sticky" style="top:130px;">
+          <span class="sar-kicker">Souhrn objednávky</span>
+          <h2 class="h5 fw-bold mb-3">Přehled položek</h2>
+          <div id="orderSidebarItems" class="small mb-3"></div>
+          <hr>
+          <div class="d-flex justify-content-between small mb-1">
+            <span>Zboží</span>
+            <span id="sumGoods">0 Kč</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-1">
+            <span>Doprava</span>
+            <span id="sumShipping">89 Kč</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-1">
+            <span>Doplňkové služby</span>
+            <span id="sumExtras">0 Kč</span>
+          </div>
+          <div id="sumDiscountRow" class="d-flex justify-content-between small text-success mb-1 d-none">
+            <span>Sleva (VINYL10)</span>
+            <span id="sumDiscount">−0 Kč</span>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between align-items-baseline mb-3">
+            <span class="fw-bold">Celkem k úhradě</span>
+            <span id="sumTotal" class="h4 fw-bold mb-0">0 Kč</span>
+          </div>
+          <div class="alert alert-secondary small mb-0 py-2">
+            <i class="bi bi-shield-check me-1"></i>Toto je ukázkový frontendový formulář. Po kliknutí na <strong>Uložit (Save)</strong> se zobrazí modální okno se shrnutím zadaných údajů.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal: Potvrzení uložení formuláře -->
+<div class="modal fade" id="orderConfirmModal" tabindex="-1" aria-labelledby="orderConfirmLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content rounded-1">
+      <div class="modal-header bg-dark text-white">
+        <h5 class="modal-title fw-bold" id="orderConfirmLabel"><i class="bi bi-check-circle-fill text-success me-2"></i>Formulář byl úspěšně uložen</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+      </div>
+      <div class="modal-body">
+        <p class="small text-muted mb-3">Děkujeme! Níže najdete přehled všech uložených údajů z vaší objednávky / poptávky.</p>
+        <div class="table-responsive">
+          <table class="table table-sm table-bordered small mb-0">
+            <tbody id="orderConfirmBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="modal-footer bg-light">
+        <button type="button" class="btn btn-outline-secondary btn-sm" onclick="window.print()"><i class="bi bi-printer me-1"></i>Vytisknout</button>
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Zavřít</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  
+<section class="sar-newsletter" aria-labelledby="newsletterHeading">
+  <div class="container">
+    <div class="row align-items-center g-3">
+      <div class="col-lg-6">
+        <h2 id="newsletterHeading" class="h4 fw-bold mb-1" style="letter-spacing:-0.02em;">Získejte další drop jako první</h2>
+        <p class="text-muted small mb-0">Nová vydání, doplnění limitovaných edic a týdenní tipy týmu přímo do e-mailu.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="js-newsletter-form d-flex gap-2 justify-content-lg-end">
+          <label for="newsletterEmail" class="visually-hidden">E-mailová adresa</label>
+          <input id="newsletterEmail" type="email" class="form-control bg-white" style="max-width:340px;" placeholder="vas@email.cz" required>
+          <button type="submit" class="btn btn-dark px-4 text-nowrap">Odebírat</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Patička -->
+  <footer class="sar-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center justify-content-between">
+        <div class="col-md-5">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-white fw-bold fs-6 mb-2">
+            <i class="bi bi-vinyl-fill"></i> Drážka
+          </a>
+          <p class="sar-footer-muted mb-0">Nezávislý obchod s vinylovými deskami, CD a příslušenstvím. Pečlivý výběr nových i bazarových titulů od roku 2018.</p>
+        </div>
+        <div class="col-md-7 text-md-end">
+          <div class="d-flex flex-wrap gap-3 gap-md-4 justify-content-md-end mb-2">
+            <a href="o-nas.html"><i class="bi bi-info-circle me-1"></i>O nás</a>
+            <a href="kontakt.html"><i class="bi bi-envelope me-1"></i>Kontakt</a>
+            <a href="doprava.html"><i class="bi bi-truck me-1"></i>Doprava a vrácení</a>
+            <a href="katalog.html"><i class="bi bi-table me-1"></i>Kompletní katalog</a>
+            <a href="objednavka.html"><i class="bi bi-bag-check me-1"></i>Objednávka</a>
+          </div>
+          <div class="sar-footer-muted">&copy; 2026 Drážka · Semestrální projekt - konceptualní web</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobilní menu (Offcanvas) -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenuOffcanvas" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="mobileMenuLabel">
+        <svg class="sar-brand-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="16" cy="16" r="15" fill="#141414"/>
+  <circle cx="16" cy="16" r="11" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.9"/>
+  <circle cx="16" cy="16" r="8" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+  <circle cx="16" cy="16" r="5" fill="#c84b28"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ffffff"/>
+</svg> Drážka
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Zavřít"></button>
+    </div>
+    <div class="offcanvas-body p-0 d-flex flex-column">
+      <div class="list-group list-group-flush">
+        <a href="index.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3">
+          <span><i class="bi bi-house me-2"></i>Úvod</span>
+          <i class="bi bi-chevron-right small opacity-50"></i>
+        </a>
+        <a href="novinky.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-stars me-2"></i>Novinky</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="vinyl.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-vinyl me-2"></i>Vinyl LP</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="cd.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-disc me-2"></i>CD</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="bazar.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-arrow-repeat me-2"></i>Bazar</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="prislusenstvi.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-speaker me-2"></i>Příslušenství</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="katalog.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3"><span><i class="bi bi-table me-2"></i>Katalog</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+<a href="objednavka.html" class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3 active bg-dark border-dark text-white"><span><i class="bi bi-bag-check me-2"></i>Objednávka</span><i class="bi bi-chevron-right small opacity-50"></i></a>
+      </div>
+      <div class="p-3 mt-auto border-top bg-light">
+        <div class="d-grid gap-2 mb-3">
+          <button type="button" class="btn btn-outline-dark btn-sm" data-bs-dismiss="offcanvas" data-bs-toggle="modal" data-bs-target="#accountModal">
+            <i class="bi bi-person me-1"></i>Přihlásit se k účtu
+          </button>
+        </div>
+        <div class="d-flex flex-wrap gap-3 small">
+          <a href="o-nas.html" class="text-dark text-decoration-none">O nás</a>
+          <a href="kontakt.html" class="text-dark text-decoration-none">Kontakt</a>
+          <a href="doprava.html" class="text-dark text-decoration-none">Doprava a vrácení</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Košík (Offcanvas) -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel">
+        <i class="bi bi-bag me-2"></i>Váš košík (<span class="js-cart-count">0</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Zavřít"></button>
+    </div>
+    <div class="px-3 py-2 bg-light border-bottom">
+      <div id="freeShippingMsg" class="small mb-1">Do dopravy zdarma zbývá <strong>1&nbsp;500 Kč</strong>.</div>
+      <div class="progress" style="height:6px;">
+        <div id="freeShippingBar" class="progress-bar bg-dark" role="progressbar" style="width:0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1"></div>
+      <div id="cartSummaryBlock" class="border-top pt-3 mt-3 d-none">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="text-muted">Mezisoučet</span>
+          <strong id="cartSubtotal" class="fs-5">0 Kč</strong>
+        </div>
+        <p class="small text-muted mb-3">Dopravu a slevový kód (např. <code>VINYL10</code>) zadáte v objednávkovém formuláři.</p>
+        <div class="d-grid gap-2">
+          <a href="objednavka.html" class="btn btn-dark">
+            <i class="bi bi-arrow-right-circle me-1"></i>Přejít k objednávce
+          </a>
+          <button type="button" id="clearCartBtn" class="btn btn-outline-secondary btn-sm">
+            <i class="bi bi-trash me-1"></i>Vyprázdnit košík
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Detail desky / položky -->
+  <div class="modal fade" id="recordDetailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-1">
+        <div class="modal-header border-bottom">
+          <div>
+            <span id="detailSku" class="sar-kicker mb-0">SAR-001</span>
+            <h2 class="modal-title h4 fw-bold" id="detailTitle">Název alba</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-5">
+              <img id="detailImg" src="img/covers/sar-001.svg" alt="Obal alba" class="img-fluid border w-100">
+              <div class="mt-3 d-flex justify-content-between align-items-center">
+                <span id="detailStock"></span>
+                <span id="detailPrice" class="fs-4 fw-bold">690 Kč</span>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div id="detailArtist" class="h5 text-muted mb-2">Interpret</div>
+              <p id="detailDesc" class="mb-3"></p>
+
+              <table class="table table-sm table-bordered small mb-3">
+                <tbody>
+                  <tr><th class="bg-light" style="width:38%;">Žánr</th><td id="detailGenre">–</td></tr>
+                  <tr><th class="bg-light">Rok vydání</th><td id="detailYear">–</td></tr>
+                  <tr><th class="bg-light">Vydavatelství</th><td id="detailLabel">–</td></tr>
+                  <tr><th class="bg-light">Stav (Goldmine)</th><td id="detailCondition">–</td></tr>
+                  <tr><th class="bg-light">Provedení</th><td id="detailPressing">–</td></tr>
+                </tbody>
+              </table>
+
+              <div id="detailTracklistWrap">
+                <h3 class="h6 fw-bold text-uppercase mb-2" style="letter-spacing:0.06em;">Seznam skladeb (Tracklist)</h3>
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="small fw-semibold text-muted mb-1">Strana A / Disk 1</div>
+                    <ul id="detailTracksA" class="list-group list-group-flush"></ul>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="small fw-semibold text-muted mb-1">Strana B / Disk 2</div>
+                    <ul id="detailTracksB" class="list-group list-group-flush"></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer bg-light">
+          <a id="detailOrderLink" href="objednavka.html" class="btn btn-outline-dark">
+            <i class="bi bi-pencil-square me-1"></i>Rychlá objednávka
+          </a>
+          <button type="button" id="detailAddToCartBtn" class="btn btn-dark js-add-cart" data-sku="SAR-001">
+            <i class="bi bi-bag-plus me-1"></i>Přidat do košíku
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Zákaznický účet -->
+  <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-1">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="accountModalLabel"><i class="bi bi-person-circle me-2"></i>Zákaznický účet</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="nav nav-tabs mb-3" id="accountTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active text-dark" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-pane" type="button" role="tab">Přihlášení</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark" id="reg-tab" data-bs-toggle="tab" data-bs-target="#reg-pane" type="button" role="tab">Registrace</button>
+            </li>
+          </ul>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="login-pane" role="tabpanel">
+              <form id="accountLoginForm">
+                <div class="mb-3">
+                  <label for="loginEmail" class="form-label small fw-semibold">E-mail</label>
+                  <input type="email" id="loginEmail" class="form-control" placeholder="jan.novak@email.cz" required>
+                </div>
+                <div class="mb-3">
+                  <label for="loginPass" class="form-label small fw-semibold">Heslo</label>
+                  <input type="password" id="loginPass" class="form-control" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">Přihlásit se</button>
+              </form>
+            </div>
+            <div class="tab-pane fade" id="reg-pane" role="tabpanel">
+              <form id="accountRegForm">
+                <div class="mb-3">
+                  <label for="regName" class="form-label small fw-semibold">Celé jméno</label>
+                  <input type="text" id="regName" class="form-control" placeholder="Jan Novák" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regEmail" class="form-label small fw-semibold">E-mail</label>
+                  <input type="email" id="regEmail" class="form-control" placeholder="jan.novak@email.cz" required>
+                </div>
+                <div class="mb-3">
+                  <label for="regPass" class="form-label small fw-semibold">Heslo</label>
+                  <input type="password" id="regPass" class="form-control" minlength="6" placeholder="Min. 6 znaků" required>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">Vytvořit účet</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast kontejner -->
+  <div id="sarToastContainer" class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index:1090;"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const form = document.getElementById('comprehensiveOrderForm');
+  const recordSel = document.getElementById('fRecordSelect');
+  const qtyInput = document.getElementById('fQty');
+  const noteInput = document.getElementById('fNote');
+  const noteCount = document.getElementById('noteCharCount');
+  const promoInput = document.getElementById('fPromo');
+  const promoBtn = document.getElementById('applyPromoBtn');
+  const promoMsg = document.getElementById('promoMsg');
+  let discountRate = 0;
+
+  const params = new URLSearchParams(window.location.search);
+  const preSku = params.get('sku');
+  if (preSku && recordSel.querySelector('option[value="' + preSku + '"]')) {
+    recordSel.value = preSku;
+  }
+
+  const dateInp = document.getElementById('fDate');
+  if (dateInp && !dateInp.value) {
+    const d = new Date(Date.now() + 2 * 86400000);
+    dateInp.value = d.toISOString().split('T')[0];
+  }
+
+  noteInput.addEventListener('input', () => {
+    noteCount.textContent = noteInput.value.length;
+  });
+
+  promoBtn.addEventListener('click', () => {
+    const code = promoInput.value.trim().toUpperCase();
+    if (code === 'VINYL10') {
+      discountRate = 0.10;
+      promoMsg.innerHTML = '<span class="text-success fw-semibold"><i class="bi bi-check2"></i> Kód uplatněn: sleva 10 %.</span>';
+    } else if (!code) {
+      discountRate = 0;
+      promoMsg.innerHTML = 'Zkuste kód <code>VINYL10</code> (−10 %).';
+    } else {
+      discountRate = 0;
+      promoMsg.innerHTML = '<span class="text-danger">Neplatný kód. Zkuste <code>VINYL10</code>.</span>';
+    }
+    updateOrderSidebar();
+  });
+
+  function updateOrderSidebar() {
+    const listEl = document.getElementById('orderSidebarItems');
+    const cart = window.SideA.getCart();
+    let goods = 0;
+    let htmlRows = '';
+
+    if (recordSel.value !== 'CART') {
+      const item = window.SideA.findItem(recordSel.value);
+      const q = Math.max(1, Number(qtyInput.value) || 1);
+      if (item) {
+        goods = item.price * q;
+        htmlRows = `<div class="d-flex justify-content-between py-1 border-bottom">
+          <span><strong>${window.SideA.escapeHtml(item.title)}</strong> × ${q}<br><span class="text-muted">${window.SideA.escapeHtml(item.artist)}</span></span>
+          <span class="fw-semibold text-nowrap">${window.SideA.formatCZK(goods)}</span>
+        </div>`;
+      }
+    } else if (cart.length > 0) {
+      htmlRows = cart.map(c => {
+        const item = window.SideA.findItem(c.sku);
+        if (!item) return '';
+        const sub = item.price * c.qty;
+        goods += sub;
+        return `<div class="d-flex justify-content-between py-1 border-bottom">
+          <span><strong>${window.SideA.escapeHtml(item.title)}</strong> × ${c.qty}<br><span class="text-muted">${window.SideA.escapeHtml(item.artist)}</span></span>
+          <span class="fw-semibold text-nowrap">${window.SideA.formatCZK(sub)}</span>
+        </div>`;
+      }).join('');
+    } else {
+      htmlRows = '<p class="text-muted mb-0">Košík je prázdný. Vyberte titul v roletce vlevo nebo <a href="katalog.html" class="text-dark fw-semibold">otevřete katalog</a>.</p>';
+    }
+
+    const shipRadio = document.querySelector('.js-ship-radio:checked');
+    let shipFee = shipRadio ? Number(shipRadio.dataset.fee) : 0;
+    if (goods >= 1500 && shipFee > 0) shipFee = 0;
+
+    let extrasFee = 0;
+    document.querySelectorAll('.js-extra-chk:checked').forEach(c => {
+      extrasFee += Number(c.dataset.fee) || 0;
+    });
+
+    const discount = Math.round(goods * discountRate);
+    const total = Math.max(0, goods - discount + (goods > 0 ? shipFee : 0) + extrasFee);
+
+    listEl.innerHTML = htmlRows;
+    document.getElementById('sumGoods').textContent = window.SideA.formatCZK(goods);
+    document.getElementById('sumShipping').textContent = goods >= 1500 ? 'Zdarma' : window.SideA.formatCZK(goods > 0 ? shipFee : 0);
+    document.getElementById('sumExtras').textContent = window.SideA.formatCZK(extrasFee);
+    const dRow = document.getElementById('sumDiscountRow');
+    if (discount > 0) {
+      dRow.classList.remove('d-none');
+      document.getElementById('sumDiscount').textContent = '−' + window.SideA.formatCZK(discount);
+    } else {
+      dRow.classList.add('d-none');
+    }
+    document.getElementById('sumTotal').textContent = window.SideA.formatCZK(total);
+  }
+
+  window.updateOrderSidebar = updateOrderSidebar;
+  [recordSel, qtyInput].forEach(el => el.addEventListener('change', updateOrderSidebar));
+  qtyInput.addEventListener('input', updateOrderSidebar);
+  document.querySelectorAll('.js-ship-radio, .js-extra-chk').forEach(el => el.addEventListener('change', updateOrderSidebar));
+
+  form.addEventListener('reset', () => {
+    form.classList.remove('was-validated');
+    discountRate = 0;
+    noteCount.textContent = '0';
+    promoMsg.innerHTML = 'Zkuste kód <code>VINYL10</code> (−10 %).';
+    setTimeout(updateOrderSidebar, 50);
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      e.stopPropagation();
+      form.classList.add('was-validated');
+      window.SideA.showToast('Zkontrolujte prosím zvýrazněná povinná pole formuláře.', 'danger');
+      return;
+    }
+
+    const extras = Array.from(document.querySelectorAll('.js-extra-chk:checked')).map(c => c.value).join(', ') || 'Žádné';
+    const selectedText = recordSel.options[recordSel.selectedIndex].text;
+    const rows = [
+      ['Jméno a příjmení', document.getElementById('fFirstName').value + ' ' + document.getElementById('fLastName').value],
+      ['Přezdívka', document.getElementById('fUsername').value ? '@' + document.getElementById('fUsername').value : '–'],
+      ['E-mail / Telefon', document.getElementById('fEmail').value + ' · +420 ' + document.getElementById('fPhone').value],
+      ['Doručovací adresa', `${document.getElementById('fStreet').value}, ${document.getElementById('fZip').value} ${document.getElementById('fCity').value}, ${document.getElementById('fCountry').value}`],
+      ['Titul / Košík', selectedText],
+      ['Počet kusů', qtyInput.value + ' ks'],
+      ['Preferovaný formát', document.querySelector('input[name="formatPref"]:checked').value],
+      ['Doprava', document.querySelector('input[name="shipping"]:checked').value],
+      ['Platba', document.getElementById('fPayment').value],
+      ['Slevový kód', promoInput.value.trim().toUpperCase() || '–'],
+      ['Orientační rozpočet', document.getElementById('fBudget').value ? document.getElementById('fBudget').value + ' Kč' : '–'],
+      ['Preferované datum', document.getElementById('fDate').value || '–'],
+      ['Doplňkové služby', extras],
+      ['Newsletter', document.getElementById('chkNewsletter').checked ? 'Ano' : 'Ne'],
+      ['Poznámka', noteInput.value.trim() || '–'],
+      ['Celkem k úhradě', document.getElementById('sumTotal').textContent]
+    ];
+
+    document.getElementById('orderConfirmBody').innerHTML = rows.map(([k, v]) =>
+      `<tr><th class="bg-light" style="width:36%;">${window.SideA.escapeHtml(k)}</th><td>${window.SideA.escapeHtml(v)}</td></tr>`
+    ).join('');
+
+    bootstrap.Modal.getOrCreateInstance(document.getElementById('orderConfirmModal')).show();
+  });
+
+  updateOrderSidebar();
+});
+</script>
+
+</body>
+</html>

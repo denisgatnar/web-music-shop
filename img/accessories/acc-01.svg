@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380" width="440" height="380" role="img" aria-label="Antistatické vnitřní obaly LP (50 ks)">
+  <rect width="440" height="380" fill="#f2f1ec"/>
+  <rect x="110" y="90" width="220" height="220" rx="6" fill="#ffffff" stroke="#181818" stroke-width="2"/><path d="M110,130 C160,170 280,170 330,130" fill="none" stroke="#181818" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="220" cy="210" r="46" fill="#e6e5df" stroke="#181818" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8" fill="#6b6b66">ACC-01 · OBALY &amp; ARCHIVACE</text>
+  <text x="24" y="352" font-family="Inter, sans-serif" font-size="12" fill="#555550">12&quot; LP · 50 ks v balení</text>
+</svg>

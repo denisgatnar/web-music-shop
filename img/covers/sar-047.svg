@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Philip Glass - Glassworks">
+  <rect width="480" height="480" fill="#262b26"/>
+  
+        <circle cx="240" cy="290" r="170" fill="#586f58" opacity="0.65"/>
+        <circle cx="240" cy="290" r="130" fill="none" stroke="#f3f4ef" stroke-width="2" opacity="0.45"/>
+        <circle cx="240" cy="290" r="92" fill="#a3b18a" opacity="0.9"/>
+        <circle cx="240" cy="290" r="42" fill="#262b26"/>
+        <rect x="0" y="305" width="480" height="175" fill="#262b26"/>
+        <line x1="44" y1="305" x2="436" y2="305" stroke="#f3f4ef" stroke-width="1.2" opacity="0.5"/>
+        
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f3f4ef" opacity="0.68">SAR-047 · 1982</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f3f4ef" opacity="0.55">MINIMALISMUS</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f3f4ef" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f3f4ef">Glassworks</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f3f4ef" opacity="0.78">Philip Glass</text>
+</svg>

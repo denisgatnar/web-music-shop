@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Coast Circuit - Quiet Signals">
+  <rect width="480" height="480" fill="#222725"/>
+  <rect x="46" y="149" width="11" height="122" fill="#c8b273" opacity="0.9"/>
+<rect x="68" y="139" width="11" height="143" fill="#f0efe9" opacity="0.55"/>
+<rect x="90" y="139" width="11" height="143" fill="#f0efe9" opacity="0.55"/>
+<rect x="112" y="150" width="11" height="121" fill="#f0efe9" opacity="0.55"/>
+<rect x="134" y="169" width="11" height="83" fill="#f0efe9" opacity="0.55"/>
+<rect x="156" y="192" width="11" height="36" fill="#c8b273" opacity="0.9"/>
+<rect x="178" y="168" width="11" height="84" fill="#f0efe9" opacity="0.55"/>
+<rect x="200" y="149" width="11" height="122" fill="#f0efe9" opacity="0.55"/>
+<rect x="222" y="139" width="11" height="143" fill="#f0efe9" opacity="0.55"/>
+<rect x="244" y="139" width="11" height="142" fill="#f0efe9" opacity="0.55"/>
+<rect x="266" y="150" width="11" height="121" fill="#c8b273" opacity="0.9"/>
+<rect x="288" y="169" width="11" height="82" fill="#f0efe9" opacity="0.55"/>
+<rect x="310" y="192" width="11" height="37" fill="#f0efe9" opacity="0.55"/>
+<rect x="332" y="168" width="11" height="85" fill="#f0efe9" opacity="0.55"/>
+<rect x="354" y="149" width="11" height="123" fill="#f0efe9" opacity="0.55"/>
+<rect x="376" y="139" width="11" height="143" fill="#c8b273" opacity="0.9"/>
+<rect x="398" y="139" width="11" height="142" fill="#f0efe9" opacity="0.55"/>
+<rect x="420" y="150" width="11" height="120" fill="#f0efe9" opacity="0.55"/>
+  <text x="36" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f0efe9" opacity="0.68">SAR-003 · 2026</text>
+  <text x="444" y="46" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#f0efe9" opacity="0.55">ELEKTRONIKA</text>
+  <line x1="36" y1="364" x2="444" y2="364" stroke="#f0efe9" stroke-width="1" opacity="0.28"/>
+  <text x="36" y="406" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#f0efe9">Quiet Signals</text>
+  <text x="36" y="436" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#f0efe9" opacity="0.78">Coast Circuit</text>
+</svg>
