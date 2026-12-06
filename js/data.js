@@ -176,7 +176,7 @@ window.SIDE_A_RECORDS = [
       "04. All Blues (11:33)",
       "05. Flamenco Sketches (9:26)"
     ],
-    "img": "img/covers/sar-006.svg"
+    "img": "img/covers/sar-006.jpg"
   },
   {
     "sku": "SAR-007",
@@ -385,7 +385,7 @@ window.SIDE_A_RECORDS = [
       "10. Oh Daddy",
       "11. Gold Dust Woman"
     ],
-    "img": "img/covers/sar-013.svg"
+    "img": "img/covers/sar-013.jpg"
   },
   {
     "sku": "SAR-014",
@@ -415,7 +415,7 @@ window.SIDE_A_RECORDS = [
       "07. Any Colour You Like",
       "08. Brain Damage / Eclipse"
     ],
-    "img": "img/covers/sar-014.svg"
+    "img": "img/covers/sar-014.jpg"
   },
   {
     "sku": "SAR-015",
@@ -451,7 +451,7 @@ window.SIDE_A_RECORDS = [
       "13. Face to Face",
       "14. Too Long"
     ],
-    "img": "img/covers/sar-015.svg"
+    "img": "img/covers/sar-015.jpg"
   },
   {
     "sku": "SAR-016",
@@ -477,7 +477,7 @@ window.SIDE_A_RECORDS = [
       "03. Part III – Pursuance (10:45)",
       "04. Part IV – Psalm (7:05)"
     ],
-    "img": "img/covers/sar-016.svg"
+    "img": "img/covers/sar-016.jpg"
   },
   {
     "sku": "SAR-017",
@@ -508,7 +508,7 @@ window.SIDE_A_RECORDS = [
       "08. Týden v elektrickém městě",
       "09. Kuře v hodinkách"
     ],
-    "img": "img/covers/sar-017.svg"
+    "img": "img/covers/sar-017.jpg"
   },
   {
     "sku": "SAR-018",
@@ -534,7 +534,7 @@ window.SIDE_A_RECORDS = [
     "tracksB": [
       "04. Nová syntéza (21:40)"
     ],
-    "img": "img/covers/sar-018.svg"
+    "img": "img/covers/sar-018.jpg"
   },
   {
     "sku": "SAR-019",
@@ -596,7 +596,7 @@ window.SIDE_A_RECORDS = [
       "09. Biscuit",
       "10. Glory Box"
     ],
-    "img": "img/covers/sar-020.svg"
+    "img": "img/covers/sar-020.jpg"
   },
   {
     "sku": "SAR-021",
@@ -628,7 +628,7 @@ window.SIDE_A_RECORDS = [
       "09. Mezzanine",
       "10. Group Four"
     ],
-    "img": "img/covers/sar-021.svg"
+    "img": "img/covers/sar-021.jpg"
   },
   {
     "sku": "SAR-022",
@@ -684,7 +684,7 @@ window.SIDE_A_RECORDS = [
       "03. Sly (10:15)",
       "04. Vein Melter (9:09)"
     ],
-    "img": "img/covers/sar-023.svg"
+    "img": "img/covers/sar-023.jpg"
   },
   {
     "sku": "SAR-024",
@@ -716,7 +716,7 @@ window.SIDE_A_RECORDS = [
       "09. Fancy Clown",
       "10. Rhinestone Cowboy"
     ],
-    "img": "img/covers/sar-024.svg"
+    "img": "img/covers/sar-024.jpg"
   },
   {
     "sku": "SAR-025",
@@ -748,7 +748,7 @@ window.SIDE_A_RECORDS = [
       "09. Jigsaw Falling into Place",
       "10. Videotape"
     ],
-    "img": "img/covers/sar-025.svg"
+    "img": "img/covers/sar-025.jpg"
   },
   {
     "sku": "SAR-026",
@@ -782,7 +782,7 @@ window.SIDE_A_RECORDS = [
       "11. Lucky",
       "12. The Tourist"
     ],
-    "img": "img/covers/sar-026.svg"
+    "img": "img/covers/sar-026.jpg"
   },
   {
     "sku": "SAR-027",
@@ -808,7 +808,7 @@ window.SIDE_A_RECORDS = [
       "03. 1/2 (12:14)",
       "04. 2/2 (9:38)"
     ],
-    "img": "img/covers/sar-027.svg"
+    "img": "img/covers/sar-027.jpg"
   },
   {
     "sku": "SAR-028",
@@ -840,7 +840,7 @@ window.SIDE_A_RECORDS = [
       "09. Carry That Weight",
       "10. The End"
     ],
-    "img": "img/covers/sar-028.svg"
+    "img": "img/covers/sar-028.jpg"
   },
   {
     "sku": "SAR-029",
@@ -870,7 +870,7 @@ window.SIDE_A_RECORDS = [
       "07. Wholy Holy",
       "08. Inner City Blues"
     ],
-    "img": "img/covers/sar-029.svg"
+    "img": "img/covers/sar-029.jpg"
   },
   {
     "sku": "SAR-030",
@@ -900,7 +900,7 @@ window.SIDE_A_RECORDS = [
       "07. As",
       "08. Another Star"
     ],
-    "img": "img/covers/sar-030.svg"
+    "img": "img/covers/sar-030.jpg"
   },
   {
     "sku": "SAR-031",
@@ -929,7 +929,7 @@ window.SIDE_A_RECORDS = [
       "06. Everybody's Jumpin'",
       "07. Pick Up Sticks"
     ],
-    "img": "img/covers/sar-031.svg"
+    "img": "img/covers/sar-031.jpg"
   },
   {
     "sku": "SAR-032",
@@ -961,7 +961,7 @@ window.SIDE_A_RECORDS = [
       "09. Interzone",
       "10. I Remember Nothing"
     ],
-    "img": "img/covers/sar-032.svg"
+    "img": "img/covers/sar-032.jpg"
   },
   {
     "sku": "SAR-033",
@@ -992,7 +992,7 @@ window.SIDE_A_RECORDS = [
       "08. Sometimes",
       "09. Soon"
     ],
-    "img": "img/covers/sar-033.svg"
+    "img": "img/covers/sar-033.jpg"
   },
   {
     "sku": "SAR-034",
@@ -1023,7 +1023,7 @@ window.SIDE_A_RECORDS = [
       "08. Altogether",
       "09. Dagger"
     ],
-    "img": "img/covers/sar-034.svg"
+    "img": "img/covers/sar-034.jpg"
   },
   {
     "sku": "SAR-035",
@@ -1056,7 +1056,7 @@ window.SIDE_A_RECORDS = [
       "10. Ptolemy",
       "11. Delphium"
     ],
-    "img": "img/covers/sar-035.svg"
+    "img": "img/covers/sar-035.jpg"
   },
   {
     "sku": "SAR-036",
@@ -1086,7 +1086,7 @@ window.SIDE_A_RECORDS = [
       "07. Olson",
       "08. Happy Cycling"
     ],
-    "img": "img/covers/sar-036.svg"
+    "img": "img/covers/sar-036.jpg"
   },
   {
     "sku": "SAR-037",
@@ -1118,7 +1118,7 @@ window.SIDE_A_RECORDS = [
       "09. A Case of You",
       "10. The Last Time I Saw Richard"
     ],
-    "img": "img/covers/sar-037.svg"
+    "img": "img/covers/sar-037.jpg"
   },
   {
     "sku": "SAR-038",
@@ -1151,7 +1151,7 @@ window.SIDE_A_RECORDS = [
       "10. Harvest Breed",
       "11. From the Morning"
     ],
-    "img": "img/covers/sar-038.svg"
+    "img": "img/covers/sar-038.jpg"
   },
   {
     "sku": "SAR-039",
@@ -1183,7 +1183,7 @@ window.SIDE_A_RECORDS = [
       "09. Represent",
       "10. It Ain't Hard to Tell"
     ],
-    "img": "img/covers/sar-039.svg"
+    "img": "img/covers/sar-039.jpg"
   },
   {
     "sku": "SAR-040",
@@ -1213,7 +1213,7 @@ window.SIDE_A_RECORDS = [
       "07. Jazz (We've Got)",
       "08. Scenario"
     ],
-    "img": "img/covers/sar-040.svg"
+    "img": "img/covers/sar-040.jpg"
   },
   {
     "sku": "SAR-041",
@@ -1241,7 +1241,7 @@ window.SIDE_A_RECORDS = [
       "05. Variatio 25–30",
       "06. Aria da capo"
     ],
-    "img": "img/covers/sar-041.svg"
+    "img": "img/covers/sar-041.jpg"
   },
   {
     "sku": "SAR-042",
@@ -1269,7 +1269,7 @@ window.SIDE_A_RECORDS = [
       "05. Tábor",
       "06. Blaník"
     ],
-    "img": "img/covers/sar-042.svg"
+    "img": "img/covers/sar-042.jpg"
   },
   {
     "sku": "SAR-043",
@@ -1301,7 +1301,7 @@ window.SIDE_A_RECORDS = [
       "09. I'll Be Your Mirror",
       "10. European Son"
     ],
-    "img": "img/covers/sar-043.svg"
+    "img": "img/covers/sar-043.jpg"
   },
   {
     "sku": "SAR-044",
@@ -1330,7 +1330,7 @@ window.SIDE_A_RECORDS = [
       "06. Seen and Not Seen",
       "07. The Overload"
     ],
-    "img": "img/covers/sar-044.svg"
+    "img": "img/covers/sar-044.jpg"
   },
   {
     "sku": "SAR-045",
@@ -1364,7 +1364,7 @@ window.SIDE_A_RECORDS = [
       "11. Harm of Will",
       "12. Unison"
     ],
-    "img": "img/covers/sar-045.svg"
+    "img": "img/covers/sar-045.jpg"
   },
   {
     "sku": "SAR-046",
@@ -1396,7 +1396,7 @@ window.SIDE_A_RECORDS = [
       "09. World's End Rhapsody",
       "10. Modal Soul"
     ],
-    "img": "img/covers/sar-046.svg"
+    "img": "img/covers/sar-046.jpg"
   },
   {
     "sku": "SAR-047",
@@ -1424,7 +1424,7 @@ window.SIDE_A_RECORDS = [
       "05. Façades",
       "06. Closing"
     ],
-    "img": "img/covers/sar-047.svg"
+    "img": "img/covers/sar-047.jpg"
   },
   {
     "sku": "SAR-048",
@@ -1454,7 +1454,7 @@ window.SIDE_A_RECORDS = [
       "07. O Grande Amor",
       "08. Vivo Sonhando"
     ],
-    "img": "img/covers/sar-048.svg"
+    "img": "img/covers/sar-048.jpg"
   },
   {
     "sku": "SAR-049",
@@ -1484,7 +1484,7 @@ window.SIDE_A_RECORDS = [
       "07. Green, Green Grass of Home",
       "08. Greystone Chapel"
     ],
-    "img": "img/covers/sar-049.svg"
+    "img": "img/covers/sar-049.jpg"
   },
   {
     "sku": "SAR-050",
@@ -1516,7 +1516,7 @@ window.SIDE_A_RECORDS = [
       "09. I'm Cryin'",
       "10. Lenny"
     ],
-    "img": "img/covers/sar-050.svg"
+    "img": "img/covers/sar-050.jpg"
   },
   {
     "sku": "SAR-051",
@@ -1602,7 +1602,7 @@ window.SIDE_A_RECORDS = [
       "CD 3: Pink Moon (11 skladeb)",
       "+ 48stránkový archivní booklet"
     ],
-    "img": "img/covers/sar-053.svg"
+    "img": "img/covers/sar-053.jpg"
   },
   {
     "sku": "SAR-054",
@@ -1636,7 +1636,7 @@ window.SIDE_A_RECORDS = [
       "11. Animals",
       "12. Black Sands"
     ],
-    "img": "img/covers/sar-054.svg"
+    "img": "img/covers/sar-054.jpg"
   },
   {
     "sku": "SAR-055",
@@ -1668,7 +1668,7 @@ window.SIDE_A_RECORDS = [
       "09. New Star in the Sky",
       "10. Le Voyage de Pénélope"
     ],
-    "img": "img/covers/sar-055.svg"
+    "img": "img/covers/sar-055.jpg"
   }
 ];
 
