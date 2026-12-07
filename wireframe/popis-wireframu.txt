@@ -1,4 +1,4 @@
-Struktura úvodní stránky na mobilním telefonu (shora dolů):
+Struktura úvodní stránky na mobilním telefonu:
 
 1. Top bar
    - Tmavý pruh přes celou šířku obrazovky se stručným sloganem obchodu
@@ -39,7 +39,7 @@ Struktura úvodní stránky na mobilním telefonu (shora dolů):
      pro zobrazení podrobností (Modal).
 
 8. Doplňkové záložky a rychlé akce
-   - 4 přepínací záložky (Tipy podle žánru, Audiofilské reedice, Péče o vinyl,
+   - 4 přepínací záložky (Tipy podle žánru, reedice, Péče o vinyl,
      Výkup sbírek) a pás odkazů s různými styly tlačítek a ikonami Bootstrap Icons.
 
 9. Newsletter
